@@ -108,7 +108,7 @@ const useElementsWidths = <Entity extends EntityBase, Meta>({
   fixedActionsCellWidth: number | undefined;
 }) => {
   const tableRef = useRef<HTMLTableElement>(null);
-  const actionsRef = useRef<HTMLDivElement>();
+  const actionsRef = useRef<HTMLDivElement>(null);
   const { width: tableWidth } = useElementDimensions(tableRef);
   const columnsIds = useMemo(() => columns.map(({ id }) => id), [columns]);
   const actionsColInnerWidth = fixedActionsCellWidth ?? actionsRef.current?.offsetWidth ?? 0;

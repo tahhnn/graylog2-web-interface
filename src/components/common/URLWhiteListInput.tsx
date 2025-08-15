@@ -65,7 +65,7 @@ const URLWhiteListInput = ({
 
   const [suggestedUrl, setSuggestedUrl] = useState(url);
   const isWhitelistError = () => currentValidationState === 'error' && isValidURL(url);
-  const urlInputRef = useRef<Input>();
+  const urlInputRef = useRef<Input>(null);
 
   const checkIsWhitelisted = useCallback(() => {
     if (url) {

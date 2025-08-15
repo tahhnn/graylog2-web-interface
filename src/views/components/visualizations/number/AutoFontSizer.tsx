@@ -96,7 +96,7 @@ const useAutoFontSize = (target, _container, height, width) => {
 };
 
 const AutoFontSizer = ({ children, target = null, height, width, center = false }: Props) => {
-  const _container = useRef<HTMLElement | undefined>();
+  const _container = useRef<HTMLElement | undefined>(undefined);
   const fontSize = useAutoFontSize(target, _container, height, width);
   const _mixedContainer: { current } = _container;
 

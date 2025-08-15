@@ -57,7 +57,7 @@ const ShowMetricsPage = () => {
   const nodeId = useNodeId(nodes);
   const { data: names, isLoading } = useQuery({
     queryKey: ['metrics', 'names', nodeId],
-    queryFn: () => ClusterNodeMetrics.byNamespace(nodeId, metricsNamespace).then(({ metrics }) => metrics as Metric[]),
+    queryFn: () => ClusterNodeMetrics.byNamespace(nodeId, metricsNamespace).then(({ metrics }) => Object.values(metrics) as Metric[]),
     enabled: nodeId !== undefined,
   });
 

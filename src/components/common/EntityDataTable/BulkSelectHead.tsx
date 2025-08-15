@@ -30,7 +30,7 @@ const useCheckboxStatus = <Entity extends EntityBase>(
   data: Readonly<Array<Entity>>,
   selectedEntityIds: Array<string>,
 ) => {
-  const checkboxRef = useRef<HTMLInputElement>();
+  const checkboxRef = useRef<HTMLInputElement>(null);
   const checkboxStatus: CheckboxStatus = useMemo(() => {
     const selectedEntities = data.filter(({ id }) => selectedEntityIds.includes(id));
 

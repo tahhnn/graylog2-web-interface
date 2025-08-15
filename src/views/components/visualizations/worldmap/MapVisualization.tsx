@@ -14,6 +14,7 @@
  * along with this program. If not, see
  * <http://www.mongodb.com/licensing/server-side-public-license>.
  */
+import type { JSX } from 'react';
 import * as React from 'react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { CircleMarker, MapContainer, Popup, TileLayer, useMap, useMapEvents } from 'react-leaflet';
@@ -156,7 +157,7 @@ const MapVisualization = ({
   const [_isMapReady, setIsMapReady] = useState<boolean>(false);
   const [_areTilesReady, setAreTilesReady] = useState<boolean>(false);
   const [_viewport, setViewport] = useState<Viewport>(DEFAULT_VIEWPORT);
-  const _map: MapRef = useRef();
+  const _map: MapRef = useRef(null);
 
   useEffect(() => {
     leafletStyles.use();

@@ -77,7 +77,7 @@ const OverlayTrigger = (
   // @ts-ignore
   OverlayTrigger.hide = close;
 
-  const containerRef = useRef();
+  const containerRef = useRef(null);
 
   const [dropdown, setDropdown] = useState<HTMLDivElement | null>(null);
   const [control, setControl] = useState<HTMLSpanElement | null>(null);
@@ -90,11 +90,11 @@ const OverlayTrigger = (
   return disabled ? (
     children
   ) : (
-    <Container ref={containerRef} data-testid={testId} className={className}>
+    <Container ref={containerRef as any} data-testid={testId} className={className}>
       <Popover opened={opened} withArrow width={width} position={placement} withinPortal>
         <Popover.Target>
           <TriggerWrap
-            className={children.props.className}
+            className={React.isValidElement(children) ? (children.props as any).className : undefined}
             ref={setControl}
             role="button"
             onClick={click ? toggle : undefined}

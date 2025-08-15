@@ -43,7 +43,7 @@ const DataAdaptersContainer = ({ children, dataAdapter = '' }: Props) => {
   }
 
   const childrenWithProps = React.Children.map(children, (child) =>
-    React.cloneElement(child, { dataAdapters, pagination }),
+    React.isValidElement(child) ? React.cloneElement(child, { dataAdapters, pagination } as any) : child
   );
 
   return <div>{childrenWithProps}</div>;

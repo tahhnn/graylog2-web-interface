@@ -24,7 +24,7 @@ import toNumber from 'lodash/toNumber';
 import type { FieldUnitType } from 'views/types';
 import type { FieldUnitState } from 'views/logic/aggregationbuilder/FieldUnit';
 
-import supportedUnits from '../../../../../../graylog2-server/src/main/resources/units/supported_units.json';
+import supportedUnits from './supported_units.json';
 
 type UnitConversionAction = 'MULTIPLY' | 'DIVIDE';
 

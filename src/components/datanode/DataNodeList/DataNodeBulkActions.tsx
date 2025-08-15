@@ -30,7 +30,7 @@ const DataNodeBulkActions = () => {
   const { selectedEntities, setSelectedEntities } = useSelectedEntities();
   const [showDialogType, setShowDialogType] = useState<'REMOVE' | 'STOP' | null>(null);
   const { refetch } = useTableFetchContext();
-  const statusTimeout = useRef<ReturnType<typeof setTimeout>>();
+  const statusTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const sleepAndClearTimer = async () => {
     if (statusTimeout.current) {

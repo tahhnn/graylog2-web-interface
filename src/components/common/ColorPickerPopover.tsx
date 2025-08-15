@@ -48,7 +48,7 @@ const ColorPickerPopover = ({
   ...rest
 }: Props) => {
   const [show, setShow] = useState(false);
-  const toggleTarget = useRef();
+  const toggleTarget = useRef(null);
 
   const handleToggle = useCallback(() => {
     setShow(!show);
@@ -69,7 +69,7 @@ const ColorPickerPopover = ({
         {cloneElement(triggerNode, {
           onClick: handleToggle,
           ref: toggleTarget,
-        })}
+        } as any)}
       </Popover.Target>
 
       <Popover.Dropdown title={title}>

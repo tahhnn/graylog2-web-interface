@@ -208,7 +208,7 @@ const WidgetGrid = () => {
   const isInteractive = useContext(InteractiveContext);
   const { focusedWidget } = useContext(WidgetFocusContext);
   const [lastUpdate, setLastUpdate] = useState<string>(undefined);
-  const preventDoubleUpdate = useRef<BackendWidgetPosition[]>();
+  const preventDoubleUpdate = useRef<BackendWidgetPosition[]>([]);
   const dispatch = useViewsDispatch();
 
   const [widgets, positions] = useWidgetsAndPositions();

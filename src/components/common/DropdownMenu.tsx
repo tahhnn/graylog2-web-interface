@@ -64,27 +64,29 @@ const StyledDropdownMenu = styled.ul.attrs(() => ({
   `,
 );
 
-function closeOnChildSelect(child: React.ReactElement, updateDepth: number, onMenuItemSelect) {
-  if (child.props?.onSelect) {
+function closeOnChildSelect(child: React.ReactElement, updateDepth: number, onMenuItemSelect: (e: SyntheticEvent) => void) {
+  const props = child.props as Record<string, any>;
+  
+  if (props && 'onSelect' in props && typeof props.onSelect === 'function') {
     return {
       onSelect: (_eventKey: string | null | undefined, event: SyntheticEvent<HTMLButtonElement>) => {
-        child.props.onSelect();
+        props.onSelect();
         onMenuItemSelect(event);
       },
     };
   }
 
-  if (child.props?.children) {
+  if (props && 'children' in props && props.children) {
     return {
       // eslint-disable-next-line @typescript-eslint/no-use-before-define
-      children: closeOnChildrenSelect(child.props.children, updateDepth + 1, onMenuItemSelect),
+      children: closeOnChildrenSelect(props.children, updateDepth + 1, onMenuItemSelect),
     };
   }
 
   return {};
 }
 
-function closeOnChildrenSelect(children: React.ReactNode, updateDepth: number, onToggle) {
+function closeOnChildrenSelect(children: React.ReactNode, updateDepth: number, onToggle: (e: SyntheticEvent) => void) {
   const maxChildDepth = 2;
 
   if (updateDepth > maxChildDepth) {
@@ -94,7 +96,7 @@ function closeOnChildrenSelect(children: React.ReactNode, updateDepth: number, o
   return React.Children.map(children, (child: React.ReactElement) =>
     child?.props
       ? React.cloneElement(child, {
-          ...child.props,
+          ...(child.props as Record<string, any>),
           ...closeOnChildSelect(child, updateDepth + 1, onToggle),
         })
       : child,

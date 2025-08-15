@@ -60,7 +60,7 @@ const searchAreaContainer = (hotspots: Array<HotspotMeta>) =>
           </Hotspot>
         ))}
       </DashboardOverlay>
-      <div inert="">{children}</div>
+      <div inert={true as any}>{children}</div>
     </StyledPageContentLayout>
   ));
 

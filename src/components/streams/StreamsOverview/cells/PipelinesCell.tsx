@@ -27,7 +27,7 @@ type Props = {
 };
 
 const PipelinesCell = ({ stream }: Props) => {
-  const buttonRef = useRef();
+  const buttonRef = useRef(null);
   const { data } = usePipelinesConnectedStream(stream.id);
 
   if (stream.is_default || !stream.is_editable) {
@@ -37,7 +37,7 @@ const PipelinesCell = ({ stream }: Props) => {
   const pipelinesCount = data?.length || 0;
 
   return (
-    <StreamCountBadge disabled={pipelinesCount === 0} ref={buttonRef} title="Connected pipelines">
+    <StreamCountBadge disabled={pipelinesCount === 0} ref={buttonRef as any} title="Connected pipelines">
       {pipelinesCount}
     </StreamCountBadge>
   );

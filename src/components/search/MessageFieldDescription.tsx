@@ -68,7 +68,7 @@ class MessageFieldDescription extends React.Component<
   _getFormattedFieldActions = () => {
     const { customFieldActions, fieldName, message } = this.props;
 
-    return customFieldActions ? React.cloneElement(customFieldActions, { fieldName, message }) : null;
+    return customFieldActions ? React.cloneElement(customFieldActions, { fieldName, message } as any) : null;
   };
 
   render() {

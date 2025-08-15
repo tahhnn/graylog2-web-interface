@@ -114,7 +114,7 @@ const SearchActionsMenu = () => {
   const currentUser = useCurrentUser();
   const loadNewView = useContext(NewViewLoaderContext);
   const isAllowedToEdit = view && view.id && _isAllowedToEdit(view, currentUser);
-  const formTarget = useRef();
+  const formTarget = useRef(null);
   const [showForm, setShowForm] = useState(false);
   const [showList, setShowList] = useState(false);
   const [showExport, setShowExport] = useState(false);
@@ -236,7 +236,7 @@ const SearchActionsMenu = () => {
         value={currentTitle}
         selectedStreamGRN={selectedStreamsGRN}
         viewId={!isNew && view.id}>
-        <SaveViewButton title={title} ref={formTarget} onClick={toggleFormModal} />
+        <SaveViewButton title={title} ref={formTarget as any} onClick={toggleFormModal} />
       </SavedSearchForm>
       <Button title="Load a previously saved search" onClick={toggleListModal}>
         <Icon name="folder" type="regular" /> Load

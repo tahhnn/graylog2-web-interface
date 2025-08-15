@@ -118,7 +118,7 @@ const FormWrap = ({
   onSubmit = () => {},
   title = null,
 }: FormWrapProps) => {
-  const formRef = useRef();
+  const formRef = useRef(null);
   const [disabledButton, setDisabledButton] = useState(disabled);
 
   const prevent = (event) => {
@@ -132,7 +132,7 @@ const FormWrap = ({
   }, [loading, disabled]);
 
   return (
-    <form onSubmit={prevent} autoComplete="off" noValidate className={className} ref={formRef}>
+    <form onSubmit={prevent} autoComplete="off" noValidate className={className} ref={formRef as any}>
       {title && (typeof title === 'string' ? <h2>{title}</h2> : title)}
       {description && (typeof description === 'string' ? <p>{description}</p> : description)}
 

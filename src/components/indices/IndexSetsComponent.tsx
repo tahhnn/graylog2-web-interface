@@ -84,7 +84,7 @@ const IndexSetsComponent = () => {
   const [statsEnabled, setStatsEnabled] = useState<boolean>(false);
   const [searchTerm, setSearchTerm] = useState<string>(undefined);
 
-  const formsRef = useRef<{ [key: string]: { open: () => void } }>();
+  const formsRef = useRef<{ [key: string]: { open: () => void } }>({});
 
   const loadData = useCallback(
     (pageNumber: number = DEFAULT_PAGE_NUMBER, limit: number = DEFAULT_PAGE_SIZE) => {

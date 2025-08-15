@@ -82,13 +82,13 @@ type TooltipProps = React.PropsWithChildren<{
 
 const Hotspot = ({ children = undefined, positionX, positionY, index }: TooltipProps) => {
   const [show, setShow] = useState(false);
-  const target = useRef();
-  const container = useRef();
+  const target = useRef(null);
+  const container = useRef(null);
   const showPopover = () => setShow(true);
   const hidePopover = () => setShow(false);
 
   return (
-    <HotspotContainer $positionX={positionX} $positionY={positionY} ref={container}>
+    <HotspotContainer $positionX={positionX} $positionY={positionY} ref={container as any}>
       <Popover opened={show} position="bottom" id="session-badge-details" width={275}>
         <Popover.Target>
           <HotspotTrigger
@@ -96,7 +96,7 @@ const Hotspot = ({ children = undefined, positionX, positionY, index }: TooltipP
             onMouseOut={hidePopover}
             onFocus={showPopover}
             onBlur={hidePopover}
-            ref={target}>
+            ref={target as any}>
             {index + 1}
           </HotspotTrigger>
         </Popover.Target>

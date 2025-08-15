@@ -92,7 +92,7 @@ const upgradeInstructionsDocumentationMessage = (
 );
 
 const DataNodeUpgradePage = () => {
-  const upgradeListRef = useRef();
+  const upgradeListRef = useRef(null);
 
   const { data, isInitialLoading } = useDataNodeUpgradeStatus();
   const [upgradeMethod, setUpgradeMethod] = useState<DataNodeUpgradeMethodType>('cluster-restart');
@@ -358,7 +358,7 @@ const DataNodeUpgradePage = () => {
                   <h3>Upgraded Nodes</h3>
                   <br />
                   <Table>
-                    <tbody ref={upgradeListRef}>
+                    <tbody ref={upgradeListRef as any}>
                       {data?.up_to_date_nodes?.map((upgraded_node) => (
                         <tr key={upgraded_node?.hostname}>
                           <td>

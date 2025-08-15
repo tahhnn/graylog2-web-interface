@@ -27,7 +27,7 @@ type Props = {
 };
 
 const StreamRulesCell = ({ stream }: Props) => {
-  const buttonRef = useRef();
+  const buttonRef = useRef(null);
   const { toggleSection, expandedSections } = useExpandedSections();
 
   const toggleRulesSection = useCallback(() => toggleSection(stream.id, 'rules'), [stream.id, toggleSection]);
@@ -42,7 +42,7 @@ const StreamRulesCell = ({ stream }: Props) => {
     <StreamCountBadge
       disabled={stream.rules.length === 0}
       onClick={toggleRulesSection}
-      ref={buttonRef}
+      ref={buttonRef as any}
       title={`${streamRulesSectionIsOpen ? 'Hide' : 'Show'} stream rules`}>
       {stream.rules.length}
     </StreamCountBadge>

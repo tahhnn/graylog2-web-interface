@@ -145,7 +145,7 @@ const SaveTimeRangeAsPresetButton = () => {
     values: { timeRangeTabs, activeTab },
     errors,
   } = useFormikContext<TimeRangePickerFormValues>();
-  const formTarget = useRef();
+  const formTarget = useRef(null);
   const activeTabTimeRange = timeRangeTabs[activeTab];
 
   const { config, refresh } = useSearchConfiguration();
@@ -198,7 +198,7 @@ const SaveTimeRangeAsPresetButton = () => {
       <Button
         disabled={!isValidTimeRange}
         title="Save current time range as preset"
-        ref={formTarget}
+        ref={formTarget as any}
         bsSize="small"
         onClick={toggleModal}>
         Save as preset
