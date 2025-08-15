@@ -12,7 +12,7 @@ manifests/*-manifest.json
 plugin
 cache
 yarn.lock
-
+.env.*
 # Webpack Stats & Analysis Files
 webpack/stats-*
 webpack/analysis-*
