@@ -264,13 +264,13 @@ const GenericPlot = ({
 
   return (
     <StyledPlot
-      data={plotChartData}
+      data={plotChartData as any}
       useResizeHandler
-      layout={plotLayout}
+      layout={plotLayout as any}
       style={style}
       onAfterPlot={_onAfterPlot}
-      onClick={interactive ? _onMarkerClick : () => false}
-      onHover={_onHoverMarker}
+      onClick={interactive ? (_onMarkerClick as any) : () => false}
+      onHover={_onHoverMarker as any}
       onUnhover={onUnhoverMarker}
       onRelayout={interactive ? _onRelayout : () => {}}
       config={config}

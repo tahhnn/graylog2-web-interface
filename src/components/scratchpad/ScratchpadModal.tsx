@@ -101,8 +101,8 @@ const StatusMessage = styled.span<{ $visible: boolean }>(
 );
 
 const Scratchpad = () => {
-  const textareaRef = useRef<HTMLTextAreaElement>();
-  const statusTimeout = useRef<ReturnType<typeof setTimeout>>();
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
+  const statusTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
   const { setScratchpadVisibility, localStorageItem } = useContext(ScratchpadContext);
   const scratchpadStore = Store.get(localStorageItem) || {};
   const [isSecurityWarningConfirmed, setSecurityWarningConfirmed] = useState<boolean>(

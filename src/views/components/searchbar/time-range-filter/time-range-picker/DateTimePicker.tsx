@@ -36,7 +36,7 @@ const Overlay = styled.div`
 const Disabled = ({ disabled, children = undefined }: React.PropsWithChildren<{ disabled: boolean }>) =>
   disabled ? (
     <Overlay>
-      <div inert="">{children}</div>
+      <div inert={true as any}>{children}</div>
     </Overlay>
   ) : (
     children

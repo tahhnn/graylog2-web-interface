@@ -49,7 +49,7 @@ type HistogramProps = {
 export default function Histogram({ data }: HistogramProps) {
   return (
     <Plot
-      data={_generateSeries(data.results)}
+      data={_generateSeries(data.results) as any}
       style={{ position: 'absolute' }}
       layout={{
         margin: {

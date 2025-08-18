@@ -52,7 +52,7 @@ const PORT = 0;
 const setUpServer = () => {
   const app = express();
 
-  app.use(formidableMiddleware());
+  app.use(formidableMiddleware() as any);
   // eslint-disable-next-line no-console
   app.use((err, _req, _res, _next) => console.error(err));
 

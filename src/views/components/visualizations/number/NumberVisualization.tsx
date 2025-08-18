@@ -92,7 +92,7 @@ const _extractFirstSeriesName = (config) => {
 };
 
 const NumberVisualization = ({ config, fields, data, height: heightProp }: VisualizationComponentProps) => {
-  const targetRef = useRef();
+  const targetRef = useRef(null);
   const unitFeatureEnabled = useFeature(UNIT_FEATURE_FLAG);
   const widgetUnits = useWidgetUnits(config);
   const onRenderComplete = useContext(RenderCompletionCallback);
@@ -142,7 +142,7 @@ const NumberVisualization = ({ config, fields, data, height: heightProp }: Visua
           {({ height, width }) => (
             <AutoFontSizer height={height} width={width} target={targetRef}>
               <Trend
-                ref={targetRef}
+                ref={targetRef as any}
                 current={value}
                 previous={previousValue}
                 trendPreference={visualizationConfig.trendPreference}

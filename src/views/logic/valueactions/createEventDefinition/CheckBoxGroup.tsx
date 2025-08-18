@@ -14,6 +14,7 @@
  * along with this program. If not, see
  * <http://www.mongodb.com/licensing/server-side-public-license>.
  */
+import type { JSX} from 'react';
 import React, { useCallback, useMemo } from 'react';
 import mapValues from 'lodash/mapValues';
 

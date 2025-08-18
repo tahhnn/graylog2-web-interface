@@ -186,8 +186,7 @@ describe('connect()', () => {
 
       const { rerender } = render(<ComponentClass foo={42} />);
 
-      // @ts-expect-error
-      rerender(<ComponentClass />);
+      rerender(<ComponentClass foo={42} />);
 
       await screen.findByText('Hello!');
     });

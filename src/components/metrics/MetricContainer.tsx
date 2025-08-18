@@ -86,7 +86,7 @@ class MetricContainer extends React.Component<Props> {
     return (
       <div>
         {React.Children.map(children, (child) =>
-          React.cloneElement(child, { metric: { full_name: fullName, count: throughput.throughput } }),
+          React.isValidElement(child) ? React.cloneElement(child, { metric: { full_name: fullName, count: throughput.throughput } } as any) : child
         )}
       </div>
     );

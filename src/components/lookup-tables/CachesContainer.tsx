@@ -40,7 +40,9 @@ const CachesContainer = ({ children, cache = '' }: Props) => {
     return <Spinner />;
   }
 
-  const childrenWithProps = React.Children.map(children, (child) => React.cloneElement(child, { caches, pagination }));
+  const childrenWithProps = React.Children.map(children, (child) => 
+    React.isValidElement(child) ? React.cloneElement(child, { caches, pagination } as any) : child
+  );
 
   return <div>{childrenWithProps}</div>;
 };

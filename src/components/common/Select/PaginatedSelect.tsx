@@ -40,7 +40,7 @@ type Props = Omit<React.ComponentProps<typeof Select>, 'options'> & {
 };
 
 const PaginatedSelect = ({ onLoadOptions, ...rest }: Props) => {
-  const selectRef = useRef();
+  const selectRef = useRef(null);
   const [paginatedOptions, setPaginatedOptions] = useState<PaginatedOptions | undefined>();
   const [isLoading, setIsLoading] = useState(false);
 

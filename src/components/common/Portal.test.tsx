@@ -29,7 +29,7 @@ describe('Portal', () => {
 
   it('should render children when a container is specified', async () => {
     const ExampleComponent = () => {
-      const container = useRef<HTMLDivElement>();
+      const container = useRef<HTMLDivElement>(null);
 
       return (
         <>

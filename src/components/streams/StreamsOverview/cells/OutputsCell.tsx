@@ -26,7 +26,7 @@ type Props = {
 };
 
 const OutputsCell = ({ stream }: Props) => {
-  const buttonRef = useRef();
+  const buttonRef = useRef(null);
 
   if (stream.is_default || !stream.is_editable) {
     return null;
@@ -35,7 +35,7 @@ const OutputsCell = ({ stream }: Props) => {
   const outputCount = stream.outputs?.length || 0;
 
   return (
-    <StreamCountBadge disabled={outputCount === 0} ref={buttonRef} title="Stream Outputs">
+    <StreamCountBadge disabled={outputCount === 0} ref={buttonRef as any} title="Stream Outputs">
       {outputCount}
     </StreamCountBadge>
   );

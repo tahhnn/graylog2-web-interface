@@ -83,7 +83,7 @@ const TimeRangeFilter = ({
   submitOnPresetChange = true,
   moveRangeProps = undefined,
 }: Props) => {
-  const containerRef = useRef();
+  const containerRef = useRef(null);
   const { showDropdownButton } = useContext(TimeRangeFilterSettingsContext);
   const sendTelemetry = useSendTelemetry();
   const location = useLocation();
@@ -119,7 +119,7 @@ const TimeRangeFilter = ({
       validTypes={validTypes}
       position={position}
       withinPortal={withinPortal}>
-      <FlexContainer className={className} ref={containerRef}>
+      <FlexContainer className={className} ref={containerRef as any}>
         {showDropdownButton && (
           <TimeRangeFilterButtons
             limitDuration={limitDuration}

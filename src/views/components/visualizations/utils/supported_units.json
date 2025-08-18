@@ -1,0 +1,139 @@
+{
+  "units": {
+    "size": [
+      {
+        "type": "base",
+        "abbrev": "B",
+        "name": "Byte",
+        "unit_type": "size"
+      },
+      {
+        "type": "derived",
+        "abbrev": "KB",
+        "name": "Kilobyte",
+        "unit_type": "size",
+        "conversion": {
+          "value": 1024,
+          "action": "MULTIPLY"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "MB",
+        "name": "Megabyte",
+        "unit_type": "size",
+        "conversion": {
+          "value": 1048576,
+          "action": "MULTIPLY"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "GB",
+        "name": "Gigabyte",
+        "unit_type": "size",
+        "conversion": {
+          "value": 1073741824,
+          "action": "MULTIPLY"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "TB",
+        "name": "Terabyte",
+        "unit_type": "size",
+        "conversion": {
+          "value": 1099511627776,
+          "action": "MULTIPLY"
+        }
+      }
+    ],
+    "time": [
+      {
+        "type": "base",
+        "abbrev": "s",
+        "name": "Second",
+        "unit_type": "time"
+      },
+      {
+        "type": "derived",
+        "abbrev": "ms",
+        "name": "Millisecond",
+        "unit_type": "time",
+        "conversion": {
+          "value": 1000,
+          "action": "DIVIDE"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "μs",
+        "name": "Microsecond",
+        "unit_type": "time",
+        "conversion": {
+          "value": 1000000,
+          "action": "DIVIDE"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "ns",
+        "name": "Nanosecond",
+        "unit_type": "time",
+        "conversion": {
+          "value": 1000000000,
+          "action": "DIVIDE"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "min",
+        "name": "Minute",
+        "unit_type": "time",
+        "conversion": {
+          "value": 60,
+          "action": "MULTIPLY"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "h",
+        "name": "Hour",
+        "unit_type": "time",
+        "conversion": {
+          "value": 3600,
+          "action": "MULTIPLY"
+        }
+      },
+      {
+        "type": "derived",
+        "abbrev": "d",
+        "name": "Day",
+        "unit_type": "time",
+        "conversion": {
+          "value": 86400,
+          "action": "MULTIPLY"
+        }
+      }
+    ],
+    "percent": [
+      {
+        "type": "base",
+        "abbrev": "%",
+        "name": "Percent",
+        "unit_type": "percent"
+      },
+      {
+        "type": "derived",
+        "abbrev": "d%",
+        "name": "Decimal Percent",
+        "unit_type": "percent",
+        "conversion": {
+          "value": 100,
+          "action": "DIVIDE"
+        }
+      }
+    ]
+  }
+}
+

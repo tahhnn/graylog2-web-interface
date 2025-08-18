@@ -39,7 +39,7 @@ type Props = {
 };
 
 const URLWhiteListFormModal = ({ newUrlEntry = '', urlType = undefined, onUpdate = () => {} }: Props) => {
-  const prevNewUrlEntry = useRef<string>();
+  const prevNewUrlEntry = useRef<string>('');
   const [config, setConfig] = useState<WhiteListConfig>({ entries: [], disabled: false });
   const [isValid, setIsValid] = useState<boolean>(false);
   const [newUrlEntryId, setNewUrlEntryId] = useState<string | undefined>();

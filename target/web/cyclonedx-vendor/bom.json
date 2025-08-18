@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
   "version": 1,
-  "serialNumber": "urn:uuid:5e72e60f-0b40-448a-8738-bf07e41c1f9c",
+  "serialNumber": "urn:uuid:1a5a567a-054b-4a88-b7bf-383b95c063ca",
   "metadata": {
-    "timestamp": "2025-08-14T15:53:55.734Z",
+    "timestamp": "2025-08-15T06:56:14.055Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -127,6 +127,70 @@
     },
     {
       "type": "library",
+      "name": "chroma-js",
+      "version": "2.6.0",
+      "bom-ref": "pkg:npm/chroma-js@2.6.0?vcs_url=git%3A%2F%2Fgithub.com%2Fgka%2Fchroma.js.git",
+      "author": "Gregor Aisch",
+      "description": "JavaScript library for color conversions",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause AND Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:npm/chroma-js@2.6.0?vcs_url=git%3A%2F%2Fgithub.com%2Fgka%2Fchroma.js.git",
+      "externalReferences": [
+        {
+          "url": "git://github.com/gka/chroma.js.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/gka/chroma.js",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/gka/chroma.js/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "moment",
+      "version": "2.30.1",
+      "bom-ref": "pkg:npm/moment@2.30.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git",
+      "author": "Iskren Ivov Chernev",
+      "description": "Parse, validate, manipulate, and display dates",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/moment@2.30.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/moment/moment.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://momentjs.com",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/moment/moment/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "react",
       "version": "18.3.1",
       "bom-ref": "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
@@ -152,39 +216,6 @@
         },
         {
           "url": "https://github.com/facebook/react/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "moment",
-      "version": "2.29.4",
-      "bom-ref": "pkg:npm/moment@2.29.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git",
-      "author": "Iskren Ivov Chernev",
-      "description": "Parse, validate, manipulate, and display dates",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/moment@2.29.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/moment/moment.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://momentjs.com",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/moment/moment/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -257,37 +288,6 @@
     },
     {
       "type": "library",
-      "name": "chroma-js",
-      "version": "2.6.0",
-      "bom-ref": "pkg:npm/chroma-js@2.6.0?vcs_url=git%3A%2F%2Fgithub.com%2Fgka%2Fchroma.js.git",
-      "author": "Gregor Aisch",
-      "description": "JavaScript library for color conversions",
-      "licenses": [
-        {
-          "expression": "(BSD-3-Clause AND Apache-2.0)"
-        }
-      ],
-      "purl": "pkg:npm/chroma-js@2.6.0?vcs_url=git%3A%2F%2Fgithub.com%2Fgka%2Fchroma.js.git",
-      "externalReferences": [
-        {
-          "url": "git://github.com/gka/chroma.js.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/gka/chroma.js",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/gka/chroma.js/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "react-router-bootstrap",
       "version": "0.26.3",
       "bom-ref": "pkg:npm/react-router-bootstrap@0.26.3?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Freact-bootstrap%2Freact-router-bootstrap.git",
@@ -353,39 +353,6 @@
     },
     {
       "type": "library",
-      "name": "jquery",
-      "version": "3.7.1",
-      "bom-ref": "pkg:npm/jquery@3.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquery%2Fjquery.git",
-      "author": "OpenJS Foundation and other contributors",
-      "description": "JavaScript library for DOM operations",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/jquery@3.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquery%2Fjquery.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/jquery/jquery.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://jquery.com",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/jquery/jquery/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "react-bootstrap",
       "version": "0.33.1",
       "bom-ref": "pkg:npm/react-bootstrap@0.33.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-bootstrap.git",
@@ -412,6 +379,39 @@
         },
         {
           "url": "https://github.com/react-bootstrap/react-bootstrap/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "formik",
+      "version": "2.4.6",
+      "bom-ref": "pkg:npm/formik@2.4.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjaredpalmer%2Fformik.git",
+      "author": "Jared Palmer",
+      "description": "Build forms in React, without the tears",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:npm/formik@2.4.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjaredpalmer%2Fformik.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/jaredpalmer/formik.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://formik.org",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/jaredpalmer/formik/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -452,6 +452,72 @@
     },
     {
       "type": "library",
+      "name": "reflux",
+      "version": "0.2.13",
+      "bom-ref": "pkg:npm/reflux@0.2.13?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Freflux%2Frefluxjs.git",
+      "author": "Mikael Brassman",
+      "description": "A simple library for uni-directional dataflow application architecture inspired by ReactJS Flux",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:npm/reflux@0.2.13?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Freflux%2Frefluxjs.git",
+      "externalReferences": [
+        {
+          "url": "git+ssh://git@github.com/reflux/refluxjs.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/reflux/refluxjs#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/reflux/refluxjs/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "styled-components",
+      "version": "6.1.1",
+      "bom-ref": "pkg:npm/styled-components@6.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fstyled-components%2Fstyled-components.git",
+      "author": "Glen Maddern",
+      "description": "CSS for the <Component> Age. Style components your way with speed, strong typing, and flexibility.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/styled-components@6.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fstyled-components%2Fstyled-components.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/styled-components/styled-components.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://styled-components.com",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/styled-components/styled-components/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "react-redux",
       "version": "9.2.0",
       "bom-ref": "pkg:npm/react-redux@9.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freact-redux.git",
@@ -478,39 +544,6 @@
         },
         {
           "url": "https://github.com/reduxjs/react-redux/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "formik",
-      "version": "2.4.6",
-      "bom-ref": "pkg:npm/formik@2.4.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjaredpalmer%2Fformik.git",
-      "author": "Jared Palmer",
-      "description": "Build forms in React, without the tears",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "purl": "pkg:npm/formik@2.4.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjaredpalmer%2Fformik.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/jaredpalmer/formik.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://formik.org",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/jaredpalmer/formik/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -583,11 +616,11 @@
     },
     {
       "type": "library",
-      "name": "styled-components",
-      "version": "6.1.1",
-      "bom-ref": "pkg:npm/styled-components@6.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fstyled-components%2Fstyled-components.git",
-      "author": "Glen Maddern",
-      "description": "CSS for the <Component> Age. Style components your way with speed, strong typing, and flexibility.",
+      "name": "jquery",
+      "version": "3.7.1",
+      "bom-ref": "pkg:npm/jquery@3.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquery%2Fjquery.git",
+      "author": "OpenJS Foundation and other contributors",
+      "description": "JavaScript library for DOM operations",
       "licenses": [
         {
           "license": {
@@ -595,53 +628,20 @@
           }
         }
       ],
-      "purl": "pkg:npm/styled-components@6.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fstyled-components%2Fstyled-components.git",
+      "purl": "pkg:npm/jquery@3.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquery%2Fjquery.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/styled-components/styled-components.git",
+          "url": "git+https://github.com/jquery/jquery.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://styled-components.com",
+          "url": "https://jquery.com",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/styled-components/styled-components/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "reflux",
-      "version": "0.2.13",
-      "bom-ref": "pkg:npm/reflux@0.2.13?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Freflux%2Frefluxjs.git",
-      "author": "Mikael Brassman",
-      "description": "A simple library for uni-directional dataflow application architecture inspired by ReactJS Flux",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "purl": "pkg:npm/reflux@0.2.13?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Freflux%2Frefluxjs.git",
-      "externalReferences": [
-        {
-          "url": "git+ssh://git@github.com/reflux/refluxjs.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/reflux/refluxjs#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/reflux/refluxjs/issues",
+          "url": "https://github.com/jquery/jquery/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -651,8 +651,8 @@
       "type": "library",
       "name": "react",
       "group": "@emotion",
-      "version": "11.10.8",
-      "bom-ref": "pkg:npm/%40emotion/react@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "version": "11.14.0",
+      "bom-ref": "pkg:npm/%40emotion/react@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
       "author": "Emotion Contributors",
       "licenses": [
         {
@@ -661,7 +661,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40emotion/react@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "purl": "pkg:npm/%40emotion/react@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
       "externalReferences": [
         {
           "url": "git+https://github.com/emotion-js/emotion.git#main",
@@ -682,44 +682,10 @@
     },
     {
       "type": "library",
-      "name": "toolkit",
-      "group": "@reduxjs",
-      "version": "2.6.0",
-      "bom-ref": "pkg:npm/%40reduxjs/toolkit@2.6.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
-      "author": "Mark Erikson",
-      "description": "The official, opinionated, batteries-included toolset for efficient Redux development",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40reduxjs/toolkit@2.6.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/reduxjs/redux-toolkit.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://redux-toolkit.js.org",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/reduxjs/redux-toolkit/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "core",
       "group": "@mantine",
-      "version": "7.17.7",
-      "bom-ref": "pkg:npm/%40mantine/core@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
+      "version": "7.17.8",
+      "bom-ref": "pkg:npm/%40mantine/core@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
       "author": "Vitaly Rtishchev",
       "description": "React components library focused on usability, accessibility and developer experience",
       "licenses": [
@@ -729,7 +695,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40mantine/core@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
+      "purl": "pkg:npm/%40mantine/core@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
       "externalReferences": [
         {
           "url": "git+https://github.com/mantinedev/mantine.git#packages/@mantine/core",
@@ -743,6 +709,74 @@
         },
         {
           "url": "https://github.com/mantinedev/mantine/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "notifications",
+      "group": "@mantine",
+      "version": "7.17.8",
+      "bom-ref": "pkg:npm/%40mantine/notifications@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
+      "author": "Vitaly Rtishchev",
+      "description": "Mantine notifications system",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40mantine/notifications@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/mantinedev/mantine.git#packages/@mantine/notifications",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://mantine.dev",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/mantinedev/mantine/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "toolkit",
+      "group": "@reduxjs",
+      "version": "2.8.2",
+      "bom-ref": "pkg:npm/%40reduxjs/toolkit@2.8.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
+      "author": "Mark Erikson",
+      "description": "The official, opinionated, batteries-included toolset for efficient Redux development",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40reduxjs/toolkit@2.8.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/reduxjs/redux-toolkit.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://redux-toolkit.js.org",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/reduxjs/redux-toolkit/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -776,40 +810,6 @@
         },
         {
           "url": "https://github.com/pbeshai/use-query-params/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "notifications",
-      "group": "@mantine",
-      "version": "7.17.7",
-      "bom-ref": "pkg:npm/%40mantine/notifications@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
-      "author": "Vitaly Rtishchev",
-      "description": "Mantine notifications system",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40mantine/notifications@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/mantinedev/mantine.git#packages/@mantine/notifications",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://mantine.dev",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/mantinedev/mantine/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -851,38 +851,6 @@
     },
     {
       "type": "library",
-      "name": "use-sync-external-store",
-      "version": "1.4.0",
-      "bom-ref": "pkg:npm/use-sync-external-store@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store",
-      "description": "Backwards compatible shim for React's useSyncExternalStore. Works with any React that supports hooks.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/use-sync-external-store@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/facebook/react.git#packages/use-sync-external-store",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://github.com/facebook/react#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/facebook/react/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "lodash-es",
       "version": "4.17.21",
       "bom-ref": "pkg:npm/lodash-es@4.17.21?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flodash%2Flodash.git",
@@ -916,6 +884,71 @@
     },
     {
       "type": "library",
+      "name": "use-sync-external-store",
+      "version": "1.5.0",
+      "bom-ref": "pkg:npm/use-sync-external-store@1.5.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store",
+      "description": "Backwards compatible shim for React's useSyncExternalStore. Works with any React that supports hooks.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/use-sync-external-store@1.5.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/facebook/react.git#packages/use-sync-external-store",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/facebook/react#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/facebook/react/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "stylis",
+      "version": "4.3.6",
+      "bom-ref": "pkg:npm/stylis@4.3.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
+      "author": "Sultan Tarimo",
+      "description": "A Light–weight CSS Preprocessor",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/stylis@4.3.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/thysultan/stylis.js.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/thysultan/stylis.js",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/thysultan/stylis.js/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "react-fast-compare",
       "version": "2.0.4",
       "bom-ref": "pkg:npm/react-fast-compare@2.0.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FFormidableLabs%2Freact-fast-compare.git",
@@ -942,302 +975,6 @@
         },
         {
           "url": "https://github.com/FormidableLabs/react-fast-compare/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "stylis",
-      "version": "4.3.0",
-      "bom-ref": "pkg:npm/stylis@4.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
-      "author": "Sultan Tarimo",
-      "description": "A Light–weight CSS Preprocessor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/stylis@4.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/thysultan/stylis.js.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/thysultan/stylis.js",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/thysultan/stylis.js/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "hoist-non-react-statics",
-      "version": "3.3.2",
-      "bom-ref": "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git",
-      "author": "Michael Ridgway",
-      "description": "Copies non-react specific statics from a child component to a parent component",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "purl": "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git",
-      "externalReferences": [
-        {
-          "url": "git://github.com/mridgway/hoist-non-react-statics.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/mridgway/hoist-non-react-statics#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/mridgway/hoist-non-react-statics/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "immer",
-      "version": "10.0.3",
-      "bom-ref": "pkg:npm/immer@10.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git",
-      "author": "Michel Weststrate",
-      "description": "Create your next immutable state by mutating the current one",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/immer@10.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/immerjs/immer.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/immerjs/immer#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/immerjs/immer/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "utils",
-      "group": "@emotion",
-      "version": "1.2.0",
-      "bom-ref": "pkg:npm/%40emotion/utils@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "internal utils for emotion",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/utils@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "cache",
-      "group": "@emotion",
-      "version": "11.10.8",
-      "bom-ref": "pkg:npm/%40emotion/cache@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "emotion's cache",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/cache@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "redux-thunk",
-      "version": "3.1.0",
-      "bom-ref": "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git",
-      "author": "Dan Abramov",
-      "description": "Thunk middleware for Redux.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/reduxjs/redux-thunk.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/reduxjs/redux-thunk",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/reduxjs/redux-thunk/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "serialize",
-      "group": "@emotion",
-      "version": "1.1.1",
-      "bom-ref": "pkg:npm/%40emotion/serialize@1.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "serialization utils for emotion",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/serialize@1.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "reselect",
-      "version": "5.1.1",
-      "bom-ref": "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git",
-      "description": "Selectors for Redux.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/reduxjs/reselect.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/reduxjs/reselect#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/reduxjs/reselect/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "weak-memoize",
-      "group": "@emotion",
-      "version": "0.3.0",
-      "bom-ref": "pkg:npm/%40emotion/weak-memoize@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "A memoization function that uses a WeakMap",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/weak-memoize@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1311,42 +1048,9 @@
     },
     {
       "type": "library",
-      "name": "use-insertion-effect-with-fallbacks",
-      "group": "@emotion",
-      "version": "1.0.0",
-      "bom-ref": "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "A wrapper package that uses `useInsertionEffect` or a fallback for it",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "tslib",
-      "version": "2.7.0",
-      "bom-ref": "pkg:npm/tslib@2.7.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
+      "version": "2.8.1",
+      "bom-ref": "pkg:npm/tslib@2.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
       "author": "Microsoft Corp.",
       "description": "Runtime library for TypeScript helper functions",
       "licenses": [
@@ -1356,7 +1060,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/tslib@2.7.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
+      "purl": "pkg:npm/tslib@2.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/Microsoft/tslib.git",
@@ -1411,32 +1115,32 @@
     },
     {
       "type": "library",
-      "name": "serialize-query-params",
-      "version": "2.0.2",
-      "bom-ref": "pkg:npm/serialize-query-params@2.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fpbeshai%2Fuse-query-params.git",
-      "author": "Peter Beshai",
-      "description": "A library for simplifying encoding and decoding URL query parameters.",
+      "name": "hoist-non-react-statics",
+      "version": "3.3.2",
+      "bom-ref": "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git",
+      "author": "Michael Ridgway",
+      "description": "Copies non-react specific statics from a child component to a parent component",
       "licenses": [
         {
           "license": {
-            "id": "ISC"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "purl": "pkg:npm/serialize-query-params@2.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fpbeshai%2Fuse-query-params.git",
+      "purl": "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/pbeshai/use-query-params.git",
+          "url": "git://github.com/mridgway/hoist-non-react-statics.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/pbeshai/use-query-params#readme",
+          "url": "https://github.com/mridgway/hoist-non-react-statics#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/pbeshai/use-query-params/issues",
+          "url": "https://github.com/mridgway/hoist-non-react-statics/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1444,12 +1148,11 @@
     },
     {
       "type": "library",
-      "name": "runtime",
-      "group": "@babel",
-      "version": "7.26.10",
-      "bom-ref": "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
-      "author": "The Babel Team",
-      "description": "babel's modular runtime helpers",
+      "name": "use-insertion-effect-with-fallbacks",
+      "group": "@emotion",
+      "version": "1.2.0",
+      "bom-ref": "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "A wrapper package that uses `useInsertionEffect` or a fallback for it",
       "licenses": [
         {
           "license": {
@@ -1457,20 +1160,218 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
+      "purl": "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
       "externalReferences": [
         {
-          "url": "git+https://github.com/babel/babel.git#packages/babel-runtime",
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
           "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+          "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://babel.dev/docs/en/next/babel-runtime",
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/babel/babel/issues",
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "utils",
+      "group": "@emotion",
+      "version": "1.4.2",
+      "bom-ref": "pkg:npm/%40emotion/utils@1.4.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "internal utils for emotion",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/utils@1.4.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "serialize",
+      "group": "@emotion",
+      "version": "1.3.3",
+      "bom-ref": "pkg:npm/%40emotion/serialize@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "serialization utils for emotion",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/serialize@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "weak-memoize",
+      "group": "@emotion",
+      "version": "0.4.0",
+      "bom-ref": "pkg:npm/%40emotion/weak-memoize@0.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "A memoization function that uses a WeakMap",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/weak-memoize@0.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cache",
+      "group": "@emotion",
+      "version": "11.14.0",
+      "bom-ref": "pkg:npm/%40emotion/cache@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "emotion's cache",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/cache@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "unitless",
+      "group": "@emotion",
+      "version": "0.8.1",
+      "bom-ref": "pkg:npm/%40emotion/unitless@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "An object of css properties that don't accept values with units",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/unitless@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "is-prop-valid",
+      "group": "@emotion",
+      "version": "1.3.1",
+      "bom-ref": "pkg:npm/%40emotion/is-prop-valid@1.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "A function to check whether a prop is valid for HTML and SVG elements",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/is-prop-valid@1.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1511,11 +1412,12 @@
     },
     {
       "type": "library",
-      "name": "unitless",
-      "group": "@emotion",
-      "version": "0.8.0",
-      "bom-ref": "pkg:npm/%40emotion/unitless@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "An object of css properties that don't accept values with units",
+      "name": "runtime",
+      "group": "@babel",
+      "version": "7.28.3",
+      "bom-ref": "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
+      "author": "The Babel Team",
+      "description": "babel's modular runtime helpers",
       "licenses": [
         {
           "license": {
@@ -1523,20 +1425,20 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40emotion/unitless@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "purl": "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
       "externalReferences": [
         {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "url": "git+https://github.com/babel/babel.git#packages/babel-runtime",
           "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
         },
         {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "url": "https://babel.dev/docs/en/next/babel-runtime",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/emotion-js/emotion/issues",
+          "url": "https://github.com/babel/babel/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1544,32 +1446,32 @@
     },
     {
       "type": "library",
-      "name": "is-prop-valid",
-      "group": "@emotion",
-      "version": "1.2.1",
-      "bom-ref": "pkg:npm/%40emotion/is-prop-valid@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "A function to check whether a prop is valid for HTML and SVG elements",
+      "name": "serialize-query-params",
+      "version": "2.0.2",
+      "bom-ref": "pkg:npm/serialize-query-params@2.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fpbeshai%2Fuse-query-params.git",
+      "author": "Peter Beshai",
+      "description": "A library for simplifying encoding and decoding URL query parameters.",
       "licenses": [
         {
           "license": {
-            "id": "MIT"
+            "id": "ISC"
           }
         }
       ],
-      "purl": "pkg:npm/%40emotion/is-prop-valid@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "purl": "pkg:npm/serialize-query-params@2.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fpbeshai%2Fuse-query-params.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "url": "git+https://github.com/pbeshai/use-query-params.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "url": "https://github.com/pbeshai/use-query-params#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/emotion-js/emotion/issues",
+          "url": "https://github.com/pbeshai/use-query-params/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1578,8 +1480,8 @@
     {
       "type": "library",
       "name": "react-remove-scroll",
-      "version": "2.6.3",
-      "bom-ref": "pkg:npm/react-remove-scroll@2.6.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
+      "version": "2.7.1",
+      "bom-ref": "pkg:npm/react-remove-scroll@2.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
       "author": "Anton Korzunov",
       "description": "Disables scroll outside of `children` node.",
       "licenses": [
@@ -1589,7 +1491,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/react-remove-scroll@2.6.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
+      "purl": "pkg:npm/react-remove-scroll@2.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/theKashey/react-remove-scroll.git",
@@ -1642,11 +1544,11 @@
     },
     {
       "type": "library",
-      "name": "classnames",
-      "version": "2.5.1",
-      "bom-ref": "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git",
-      "author": "Jed Watson",
-      "description": "A simple utility for conditionally joining classNames together",
+      "name": "immer",
+      "version": "10.1.1",
+      "bom-ref": "pkg:npm/immer@10.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git",
+      "author": "Michel Weststrate",
+      "description": "Create your next immutable state by mutating the current one",
       "licenses": [
         {
           "license": {
@@ -1654,20 +1556,20 @@
           }
         }
       ],
-      "purl": "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git",
+      "purl": "pkg:npm/immer@10.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/JedWatson/classnames.git",
+          "url": "git+https://github.com/immerjs/immer.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/JedWatson/classnames#readme",
+          "url": "https://github.com/immerjs/immer#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/JedWatson/classnames/issues",
+          "url": "https://github.com/immerjs/immer/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1675,11 +1577,11 @@
     },
     {
       "type": "library",
-      "name": "dom-helpers",
-      "version": "3.4.0",
-      "bom-ref": "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
-      "author": "Jason Quense",
-      "description": "tiny modular DOM lib for ie8+",
+      "name": "redux-thunk",
+      "version": "3.1.0",
+      "bom-ref": "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git",
+      "author": "Dan Abramov",
+      "description": "Thunk middleware for Redux.",
       "licenses": [
         {
           "license": {
@@ -1687,20 +1589,52 @@
           }
         }
       ],
-      "purl": "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
+      "purl": "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/jquense/dom-helpers.git",
+          "url": "git+https://github.com/reduxjs/redux-thunk.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/jquense/dom-helpers#readme",
+          "url": "https://github.com/reduxjs/redux-thunk",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/jquense/dom-helpers/issues",
+          "url": "https://github.com/reduxjs/redux-thunk/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "reselect",
+      "version": "5.1.1",
+      "bom-ref": "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git",
+      "description": "Selectors for Redux.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/reduxjs/reselect.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/reduxjs/reselect#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/reduxjs/reselect/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1710,9 +1644,9 @@
       "type": "library",
       "name": "runtime-corejs2",
       "group": "@babel",
-      "version": "7.13.10",
-      "bom-ref": "pkg:npm/%40babel/runtime-corejs2@7.13.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
-      "author": "Sebastian McKenzie",
+      "version": "7.28.3",
+      "bom-ref": "pkg:npm/%40babel/runtime-corejs2@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
+      "author": "The Babel Team",
       "description": "babel's modular runtime helpers with core-js@2 polyfilling",
       "licenses": [
         {
@@ -1721,7 +1655,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40babel/runtime-corejs2@7.13.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
+      "purl": "pkg:npm/%40babel/runtime-corejs2@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
       "externalReferences": [
         {
           "url": "git+https://github.com/babel/babel.git#packages/babel-runtime-corejs2",
@@ -1735,6 +1669,39 @@
         },
         {
           "url": "https://github.com/babel/babel/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-router-dom",
+      "version": "6.27.0",
+      "bom-ref": "pkg:npm/react-router-dom@6.27.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/react-router-dom",
+      "author": "Remix Software",
+      "description": "Declarative routing for React web applications",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-router-dom@6.27.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/react-router-dom",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/remix-run/react-router.git#packages/react-router-dom",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/remix-run/react-router#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/remix-run/react-router/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1775,11 +1742,43 @@
     },
     {
       "type": "library",
-      "name": "keycode",
-      "version": "2.2.0",
-      "bom-ref": "pkg:npm/keycode@2.2.0?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git",
-      "author": "Tim Oxley",
-      "description": "Convert between keyboard keycodes and keynames and vice versa.",
+      "name": "react-transition-group",
+      "version": "2.9.0",
+      "bom-ref": "pkg:npm/react-transition-group@2.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
+      "description": "A react component toolset for managing animations",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-transition-group@2.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/reactjs/react-transition-group.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/reactjs/react-transition-group#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/reactjs/react-transition-group/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "classnames",
+      "version": "2.5.1",
+      "bom-ref": "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git",
+      "author": "Jed Watson",
+      "description": "A simple utility for conditionally joining classNames together",
       "licenses": [
         {
           "license": {
@@ -1787,20 +1786,20 @@
           }
         }
       ],
-      "purl": "pkg:npm/keycode@2.2.0?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git",
+      "purl": "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git",
       "externalReferences": [
         {
-          "url": "git://github.com/timoxley/keycode.git",
+          "url": "git+https://github.com/JedWatson/classnames.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/timoxley/keycode",
+          "url": "https://github.com/JedWatson/classnames#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/timoxley/keycode/issues",
+          "url": "https://github.com/JedWatson/classnames/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1875,76 +1874,11 @@
     },
     {
       "type": "library",
-      "name": "react-transition-group",
-      "version": "2.9.0",
-      "bom-ref": "pkg:npm/react-transition-group@2.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
-      "description": "A react component toolset for managing animations",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "purl": "pkg:npm/react-transition-group@2.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/reactjs/react-transition-group.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/reactjs/react-transition-group#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/reactjs/react-transition-group/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "react-router-dom",
-      "version": "6.27.0",
-      "bom-ref": "pkg:npm/react-router-dom@6.27.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/react-router-dom",
-      "author": "Remix Software",
-      "description": "Declarative routing for React web applications",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/react-router-dom@6.27.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/react-router-dom",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/remix-run/react-router.git#packages/react-router-dom",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://github.com/remix-run/react-router#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/remix-run/react-router/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "uncontrollable",
-      "version": "7.1.1",
-      "bom-ref": "pkg:npm/uncontrollable@7.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
+      "name": "dom-helpers",
+      "version": "3.4.0",
+      "bom-ref": "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
       "author": "Jason Quense",
-      "description": "Wrap a controlled react component, to allow specific prop/handler pairs to be uncontrolled",
+      "description": "tiny modular DOM lib for ie8+",
       "licenses": [
         {
           "license": {
@@ -1952,20 +1886,53 @@
           }
         }
       ],
-      "purl": "pkg:npm/uncontrollable@7.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
+      "purl": "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/jquense/uncontrollable.git",
+          "url": "git+https://github.com/jquense/dom-helpers.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/jquense/uncontrollable#readme",
+          "url": "https://github.com/jquense/dom-helpers#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/jquense/uncontrollable/issues",
+          "url": "https://github.com/jquense/dom-helpers/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "keycode",
+      "version": "2.2.1",
+      "bom-ref": "pkg:npm/keycode@2.2.1?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git",
+      "author": "Tim Oxley",
+      "description": "Convert between keyboard keycodes and keynames and vice versa.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/keycode@2.2.1?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git",
+      "externalReferences": [
+        {
+          "url": "git://github.com/timoxley/keycode.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/timoxley/keycode",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/timoxley/keycode/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -1974,8 +1941,8 @@
     {
       "type": "library",
       "name": "react-overlays",
-      "version": "0.9.1",
-      "bom-ref": "pkg:npm/react-overlays@0.9.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
+      "version": "0.9.3",
+      "bom-ref": "pkg:npm/react-overlays@0.9.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
       "author": "Jason Quense",
       "description": "Utilities for creating robust overlay components",
       "licenses": [
@@ -1985,7 +1952,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/react-overlays@0.9.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
+      "purl": "pkg:npm/react-overlays@0.9.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/react-bootstrap/react-overlays.git",
@@ -2006,10 +1973,11 @@
     },
     {
       "type": "library",
-      "name": "scheduler",
-      "version": "0.23.0",
-      "bom-ref": "pkg:npm/scheduler@0.23.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler",
-      "description": "Cooperative scheduler for the browser environment.",
+      "name": "uncontrollable",
+      "version": "7.2.0",
+      "bom-ref": "pkg:npm/uncontrollable@7.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
+      "author": "Jason Quense",
+      "description": "Wrap a controlled react component, to allow specific prop/handler pairs to be uncontrolled",
       "licenses": [
         {
           "license": {
@@ -2017,53 +1985,20 @@
           }
         }
       ],
-      "purl": "pkg:npm/scheduler@0.23.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler",
+      "purl": "pkg:npm/uncontrollable@7.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/facebook/react.git#packages/scheduler",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://reactjs.org/",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/facebook/react/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "invariant",
-      "version": "2.2.4",
-      "bom-ref": "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git",
-      "author": "Andres Suarez",
-      "description": "invariant",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/zertosh/invariant.git",
+          "url": "git+https://github.com/jquense/uncontrollable.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/zertosh/invariant#readme",
+          "url": "https://github.com/jquense/uncontrollable#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/zertosh/invariant/issues",
+          "url": "https://github.com/jquense/uncontrollable/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -2104,10 +2039,75 @@
     },
     {
       "type": "library",
+      "name": "invariant",
+      "version": "2.2.4",
+      "bom-ref": "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git",
+      "author": "Andres Suarez",
+      "description": "invariant",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/zertosh/invariant.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/zertosh/invariant#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/zertosh/invariant/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scheduler",
+      "version": "0.23.2",
+      "bom-ref": "pkg:npm/scheduler@0.23.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler",
+      "description": "Cooperative scheduler for the browser environment.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/scheduler@0.23.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/facebook/react.git#packages/scheduler",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://reactjs.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/facebook/react/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "hooks",
       "group": "@mantine",
-      "version": "7.17.7",
-      "bom-ref": "pkg:npm/%40mantine/hooks@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
+      "version": "7.17.8",
+      "bom-ref": "pkg:npm/%40mantine/hooks@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
       "author": "Vitaly Rtishchev",
       "description": "A collection of 50+ hooks for state and UI management",
       "licenses": [
@@ -2117,10 +2117,76 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40mantine/hooks@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
+      "purl": "pkg:npm/%40mantine/hooks@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
       "externalReferences": [
         {
           "url": "git+https://github.com/mantinedev/mantine.git#packages/@mantine/hooks",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://mantine.dev",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/mantinedev/mantine/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react-transition-group",
+      "version": "4.4.5",
+      "bom-ref": "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
+      "description": "A react component toolset for managing animations",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/reactjs/react-transition-group.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/reactjs/react-transition-group#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/reactjs/react-transition-group/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "store",
+      "group": "@mantine",
+      "version": "7.17.8",
+      "bom-ref": "pkg:npm/%40mantine/store@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
+      "author": "Vitaly Rtishchev",
+      "description": "A library to sync external React state updates",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40mantine/store@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/mantinedev/mantine.git#packages/@mantine/store",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
         },
@@ -2171,6 +2237,38 @@
     },
     {
       "type": "library",
+      "name": "react-is",
+      "version": "16.13.1",
+      "bom-ref": "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is",
+      "description": "Brand checking of React Elements.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/facebook/react.git#packages/react-is",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://reactjs.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/facebook/react/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "react",
       "group": "@floating-ui",
       "version": "0.26.28",
@@ -2205,10 +2303,11 @@
     },
     {
       "type": "library",
-      "name": "react-is",
-      "version": "16.13.1",
-      "bom-ref": "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is",
-      "description": "Brand checking of React Elements.",
+      "name": "unitless",
+      "group": "@emotion",
+      "version": "0.10.0",
+      "bom-ref": "pkg:npm/%40emotion/unitless@0.10.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "An object of css properties that don't accept values with units",
       "licenses": [
         {
           "license": {
@@ -2216,20 +2315,86 @@
           }
         }
       ],
-      "purl": "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is",
+      "purl": "pkg:npm/%40emotion/unitless@0.10.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
       "externalReferences": [
         {
-          "url": "git+https://github.com/facebook/react.git#packages/react-is",
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
           "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+          "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://reactjs.org/",
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/facebook/react/issues",
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "memoize",
+      "group": "@emotion",
+      "version": "0.9.0",
+      "bom-ref": "pkg:npm/%40emotion/memoize@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "emotion's memoize utility",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/memoize@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "hash",
+      "group": "@emotion",
+      "version": "0.9.2",
+      "bom-ref": "pkg:npm/%40emotion/hash@0.9.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "description": "A MurmurHash2 implementation",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40emotion/hash@0.9.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/emotion-js/emotion.git#main",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/emotion-js/emotion/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -2238,8 +2403,8 @@
     {
       "type": "library",
       "name": "stylis",
-      "version": "4.1.4",
-      "bom-ref": "pkg:npm/stylis@4.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
+      "version": "4.2.0",
+      "bom-ref": "pkg:npm/stylis@4.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
       "author": "Sultan Tarimo",
       "description": "A Light–weight CSS Preprocessor",
       "licenses": [
@@ -2249,7 +2414,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/stylis@4.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
+      "purl": "pkg:npm/stylis@4.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/thysultan/stylis.js.git",
@@ -2270,43 +2435,10 @@
     },
     {
       "type": "library",
-      "name": "hash",
-      "group": "@emotion",
-      "version": "0.9.0",
-      "bom-ref": "pkg:npm/%40emotion/hash@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "A MurmurHash2 implementation",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/hash@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "sheet",
       "group": "@emotion",
-      "version": "1.2.1",
-      "bom-ref": "pkg:npm/%40emotion/sheet@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "version": "1.4.0",
+      "bom-ref": "pkg:npm/%40emotion/sheet@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
       "description": "emotion's stylesheet",
       "licenses": [
         {
@@ -2315,7 +2447,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40emotion/sheet@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "purl": "pkg:npm/%40emotion/sheet@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
       "externalReferences": [
         {
           "url": "git+https://github.com/emotion-js/emotion.git#main",
@@ -2329,71 +2461,6 @@
         },
         {
           "url": "https://github.com/emotion-js/emotion/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "memoize",
-      "group": "@emotion",
-      "version": "0.8.0",
-      "bom-ref": "pkg:npm/%40emotion/memoize@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "emotion's memoize utility",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/memoize@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "react-transition-group",
-      "version": "4.4.5",
-      "bom-ref": "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
-      "description": "A react component toolset for managing animations",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "purl": "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/reactjs/react-transition-group.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/reactjs/react-transition-group#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/reactjs/react-transition-group/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -2402,8 +2469,8 @@
     {
       "type": "library",
       "name": "react-number-format",
-      "version": "5.4.3",
-      "bom-ref": "pkg:npm/react-number-format@5.4.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
+      "version": "5.4.4",
+      "bom-ref": "pkg:npm/react-number-format@5.4.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
       "author": "Sudhanshu Yadav",
       "description": "React component to format number in an input or as a text.",
       "licenses": [
@@ -2413,7 +2480,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/react-number-format@5.4.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
+      "purl": "pkg:npm/react-number-format@5.4.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/s-yadav/react-number-format.git",
@@ -2427,73 +2494,6 @@
         },
         {
           "url": "https://github.com/s-yadav/react-number-format/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "store",
-      "group": "@mantine",
-      "version": "7.17.7",
-      "bom-ref": "pkg:npm/%40mantine/store@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
-      "author": "Vitaly Rtishchev",
-      "description": "A library to sync external React state updates",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40mantine/store@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/mantinedev/mantine.git#packages/@mantine/store",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://mantine.dev",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/mantinedev/mantine/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "memoize",
-      "group": "@emotion",
-      "version": "0.8.1",
-      "bom-ref": "pkg:npm/%40emotion/memoize@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "description": "emotion's memoize utility",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40emotion/memoize@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/emotion-js/emotion.git#main",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/tree/main#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/emotion-js/emotion/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -2535,8 +2535,8 @@
     {
       "type": "library",
       "name": "core-js",
-      "version": "2.6.11",
-      "bom-ref": "pkg:npm/core-js@2.6.11?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git",
+      "version": "2.6.12",
+      "bom-ref": "pkg:npm/core-js@2.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git",
       "description": "Standard library",
       "licenses": [
         {
@@ -2545,7 +2545,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/core-js@2.6.11?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git",
+      "purl": "pkg:npm/core-js@2.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/zloirock/core-js.git",
@@ -2633,8 +2633,8 @@
       "type": "library",
       "name": "utils",
       "group": "@floating-ui",
-      "version": "0.2.8",
-      "bom-ref": "pkg:npm/%40floating-ui/utils@0.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
+      "version": "0.2.10",
+      "bom-ref": "pkg:npm/%40floating-ui/utils@0.2.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
       "author": "atomiks",
       "description": "Utilities for Floating UI",
       "licenses": [
@@ -2644,7 +2644,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/utils@0.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
+      "purl": "pkg:npm/%40floating-ui/utils@0.2.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
       "externalReferences": [
         {
           "url": "git+https://github.com/floating-ui/floating-ui.git#packages/utils",
@@ -2700,8 +2700,8 @@
       "type": "library",
       "name": "react-dom",
       "group": "@floating-ui",
-      "version": "2.1.2",
-      "bom-ref": "pkg:npm/%40floating-ui/react-dom@2.1.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom",
+      "version": "2.1.5",
+      "bom-ref": "pkg:npm/%40floating-ui/react-dom@2.1.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom",
       "author": "atomiks",
       "description": "Floating UI for React DOM",
       "licenses": [
@@ -2711,7 +2711,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/react-dom@2.1.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom",
+      "purl": "pkg:npm/%40floating-ui/react-dom@2.1.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom",
       "externalReferences": [
         {
           "url": "git+https://github.com/floating-ui/floating-ui.git#packages/react-dom",
@@ -2732,41 +2732,9 @@
     },
     {
       "type": "library",
-      "name": "use-latest",
-      "version": "1.2.1",
-      "bom-ref": "pkg:npm/use-latest@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
-      "description": "A React helper hook for storing latest value in ref object (updated in useEffect's callback).",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/use-latest@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/Andarist/use-latest.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/Andarist/use-latest#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/Andarist/use-latest/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "use-composed-ref",
-      "version": "1.3.0",
-      "bom-ref": "pkg:npm/use-composed-ref@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git",
+      "version": "1.4.0",
+      "bom-ref": "pkg:npm/use-composed-ref@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git",
       "description": "React hook which creates a ref function from given refs. Useful when using forwardRef.",
       "licenses": [
         {
@@ -2775,7 +2743,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/use-composed-ref@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git",
+      "purl": "pkg:npm/use-composed-ref@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/Andarist/use-composed-ref.git",
@@ -2789,6 +2757,38 @@
         },
         {
           "url": "https://github.com/Andarist/use-composed-ref/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "use-latest",
+      "version": "1.3.0",
+      "bom-ref": "pkg:npm/use-latest@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
+      "description": "A React helper hook for storing latest value in ref object (updated in useEffect's callback).",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/use-latest@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/Andarist/use-latest.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/Andarist/use-latest#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/Andarist/use-latest/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -2829,12 +2829,11 @@
     },
     {
       "type": "library",
-      "name": "dom",
-      "group": "@floating-ui",
-      "version": "1.6.12",
-      "bom-ref": "pkg:npm/%40floating-ui/dom@1.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
-      "author": "atomiks",
-      "description": "Floating UI for the web",
+      "name": "dom-helpers",
+      "version": "5.2.1",
+      "bom-ref": "pkg:npm/dom-helpers@5.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git",
+      "author": "Jason Quense",
+      "description": "tiny modular DOM lib for ie9+",
       "licenses": [
         {
           "license": {
@@ -2842,20 +2841,20 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/dom@1.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
+      "purl": "pkg:npm/dom-helpers@5.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git",
       "externalReferences": [
         {
-          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/dom",
+          "url": "git+https://github.com/react-bootstrap/dom-helpers.git",
           "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+          "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://floating-ui.com",
+          "url": "https://github.com/react-bootstrap/dom-helpers#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/floating-ui/floating-ui",
+          "url": "https://github.com/react-bootstrap/dom-helpers/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -2929,6 +2928,40 @@
     },
     {
       "type": "library",
+      "name": "dom",
+      "group": "@floating-ui",
+      "version": "1.7.3",
+      "bom-ref": "pkg:npm/%40floating-ui/dom@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
+      "author": "atomiks",
+      "description": "Floating UI for the web",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40floating-ui/dom@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/floating-ui/floating-ui.git#packages/dom",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://floating-ui.com",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/floating-ui/floating-ui",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "react-remove-scroll-bar",
       "version": "2.3.8",
       "bom-ref": "pkg:npm/react-remove-scroll-bar@2.3.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll-bar.git",
@@ -2963,8 +2996,8 @@
     {
       "type": "library",
       "name": "use-isomorphic-layout-effect",
-      "version": "1.2.0",
-      "bom-ref": "pkg:npm/use-isomorphic-layout-effect@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git",
+      "version": "1.2.1",
+      "bom-ref": "pkg:npm/use-isomorphic-layout-effect@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git",
       "description": "A React helper hook for scheduling a layout effect with a fallback to a regular effect for environments where layout effects should not be used (such as server-side rendering).",
       "licenses": [
         {
@@ -2973,7 +3006,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/use-isomorphic-layout-effect@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git",
+      "purl": "pkg:npm/use-isomorphic-layout-effect@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git",
       "externalReferences": [
         {
           "url": "git+https://github.com/Andarist/use-isomorphic-layout-effect.git",
@@ -2987,39 +3020,6 @@
         },
         {
           "url": "https://github.com/Andarist/use-isomorphic-layout-effect/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "dom-helpers",
-      "version": "5.2.0",
-      "bom-ref": "pkg:npm/dom-helpers@5.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git",
-      "author": "Jason Quense",
-      "description": "tiny modular DOM lib for ie9+",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/dom-helpers@5.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/react-bootstrap/dom-helpers.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/react-bootstrap/dom-helpers#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/react-bootstrap/dom-helpers/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         }
@@ -3062,8 +3062,8 @@
       "type": "library",
       "name": "core",
       "group": "@floating-ui",
-      "version": "1.6.8",
-      "bom-ref": "pkg:npm/%40floating-ui/core@1.6.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
+      "version": "1.7.3",
+      "bom-ref": "pkg:npm/%40floating-ui/core@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
       "author": "atomiks",
       "description": "Positioning library for floating elements: tooltips, popovers, dropdowns, and more",
       "licenses": [
@@ -3073,7 +3073,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/core@1.6.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
+      "purl": "pkg:npm/%40floating-ui/core@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
       "externalReferences": [
         {
           "url": "git+https://github.com/floating-ui/floating-ui.git#packages/core",
@@ -3166,16 +3166,16 @@
     {
       "ref": "pkg:npm/graylog-web-interface@7.0.0-SNAPSHOT?vcs_url=git%3A%2F%2Fgithub.com%2Fgraylog2%2Fgraylog2-web-interface.git",
       "dependsOn": [
-        "pkg:npm/%40emotion/react@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/%40mantine/core@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
-        "pkg:npm/%40mantine/notifications@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
-        "pkg:npm/%40reduxjs/toolkit@2.6.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
+        "pkg:npm/%40emotion/react@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40mantine/core@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
+        "pkg:npm/%40mantine/notifications@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
+        "pkg:npm/%40reduxjs/toolkit@2.8.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
         "pkg:npm/%40tanstack/react-query@5.83.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/react-query",
         "pkg:npm/chroma-js@2.6.0?vcs_url=git%3A%2F%2Fgithub.com%2Fgka%2Fchroma.js.git",
         "pkg:npm/formik@2.4.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjaredpalmer%2Fformik.git",
         "pkg:npm/jquery@3.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquery%2Fjquery.git",
         "pkg:npm/leaflet@1.9.4?vcs_url=git%3A%2F%2Fgithub.com%2FLeaflet%2FLeaflet.git",
-        "pkg:npm/moment@2.29.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git",
+        "pkg:npm/moment@2.30.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git",
         "pkg:npm/moment-timezone@0.6.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment-timezone.git",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
         "pkg:npm/react-bootstrap@0.33.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-bootstrap.git",
@@ -3191,26 +3191,26 @@
       ]
     },
     {
-      "ref": "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
+      "ref": "pkg:npm/chroma-js@2.6.0?vcs_url=git%3A%2F%2Fgithub.com%2Fgka%2Fchroma.js.git"
     },
     {
-      "ref": "pkg:npm/moment@2.29.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git"
+      "ref": "pkg:npm/moment@2.30.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git"
+    },
+    {
+      "ref": "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
     },
     {
       "ref": "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
       "dependsOn": [
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/scheduler@0.23.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler"
+        "pkg:npm/scheduler@0.23.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler"
       ]
     },
     {
       "ref": "pkg:npm/moment-timezone@0.6.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment-timezone.git",
       "dependsOn": [
-        "pkg:npm/moment@2.29.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git"
+        "pkg:npm/moment@2.30.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmoment%2Fmoment.git"
       ]
-    },
-    {
-      "ref": "pkg:npm/chroma-js@2.6.0?vcs_url=git%3A%2F%2Fgithub.com%2Fgka%2Fchroma.js.git"
     },
     {
       "ref": "pkg:npm/react-router-bootstrap@0.26.3?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Freact-bootstrap%2Freact-router-bootstrap.git",
@@ -3224,12 +3224,9 @@
       "ref": "pkg:npm/leaflet@1.9.4?vcs_url=git%3A%2F%2Fgithub.com%2FLeaflet%2FLeaflet.git"
     },
     {
-      "ref": "pkg:npm/jquery@3.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquery%2Fjquery.git"
-    },
-    {
       "ref": "pkg:npm/react-bootstrap@0.33.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-bootstrap.git",
       "dependsOn": [
-        "pkg:npm/%40babel/runtime-corejs2@7.13.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
+        "pkg:npm/%40babel/runtime-corejs2@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
         "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git",
         "pkg:npm/prop-types@15.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Fprop-types.git",
@@ -3237,26 +3234,12 @@
         "pkg:npm/warning@3.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FBerkeleyTrue%2Fwarning.git",
         "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
         "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
-        "pkg:npm/keycode@2.2.0?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git",
-        "pkg:npm/uncontrollable@7.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
         "pkg:npm/react-transition-group@2.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
-        "pkg:npm/react-overlays@0.9.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
+        "pkg:npm/keycode@2.2.1?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git",
+        "pkg:npm/uncontrollable@7.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
+        "pkg:npm/react-overlays@0.9.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
         "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git",
         "pkg:npm/react-prop-types@0.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-prop-types.git"
-      ]
-    },
-    {
-      "ref": "pkg:npm/react-router@6.27.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/react-router",
-      "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/%40remix-run/router@1.20.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/router"
-      ]
-    },
-    {
-      "ref": "pkg:npm/react-redux@9.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freact-redux.git",
-      "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/use-sync-external-store@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store"
       ]
     },
     {
@@ -3271,23 +3254,10 @@
       ]
     },
     {
-      "ref": "pkg:npm/redux@5.0.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux.git"
-    },
-    {
-      "ref": "pkg:npm/reflux-core@0.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freflux%2Freflux-core.git",
+      "ref": "pkg:npm/react-router@6.27.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/react-router",
       "dependsOn": [
-        "pkg:npm/eventemitter3@1.2.0?vcs_url=git%3A%2F%2Fgithub.com%2Fprimus%2Feventemitter3.git"
-      ]
-    },
-    {
-      "ref": "pkg:npm/styled-components@6.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fstyled-components%2Fstyled-components.git",
-      "dependsOn": [
-        "pkg:npm/tslib@2.7.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
-        "pkg:npm/%40emotion/is-prop-valid@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/shallowequal@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fdashed%2Fshallowequal.git",
-        "pkg:npm/stylis@4.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
-        "pkg:npm/%40emotion/unitless@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+        "pkg:npm/%40remix-run/router@1.20.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/router"
       ]
     },
     {
@@ -3297,38 +3267,78 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40emotion/react@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "ref": "pkg:npm/styled-components@6.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fstyled-components%2Fstyled-components.git",
       "dependsOn": [
+        "pkg:npm/tslib@2.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
+        "pkg:npm/%40emotion/is-prop-valid@1.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/%40emotion/cache@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
-        "pkg:npm/%40emotion/weak-memoize@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git",
-        "pkg:npm/%40emotion/utils@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/%40emotion/serialize@1.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+        "pkg:npm/shallowequal@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fdashed%2Fshallowequal.git",
+        "pkg:npm/stylis@4.3.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
+        "pkg:npm/%40emotion/unitless@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
       ]
     },
     {
-      "ref": "pkg:npm/%40reduxjs/toolkit@2.6.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
+      "ref": "pkg:npm/react-redux@9.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freact-redux.git",
       "dependsOn": [
-        "pkg:npm/redux@5.0.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux.git",
-        "pkg:npm/immer@10.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git",
-        "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git",
-        "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git"
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/use-sync-external-store@1.5.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store"
       ]
     },
     {
-      "ref": "pkg:npm/%40mantine/core@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
+      "ref": "pkg:npm/redux@5.0.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux.git"
+    },
+    {
+      "ref": "pkg:npm/reflux-core@0.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freflux%2Freflux-core.git",
       "dependsOn": [
-        "pkg:npm/react-remove-scroll@2.6.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
+        "pkg:npm/eventemitter3@1.2.0?vcs_url=git%3A%2F%2Fgithub.com%2Fprimus%2Feventemitter3.git"
+      ]
+    },
+    {
+      "ref": "pkg:npm/jquery@3.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquery%2Fjquery.git"
+    },
+    {
+      "ref": "pkg:npm/%40emotion/react@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "dependsOn": [
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/%40mantine/hooks@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
+        "pkg:npm/%40emotion/utils@1.4.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40emotion/serialize@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40emotion/cache@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
+        "pkg:npm/%40emotion/weak-memoize@0.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40mantine/core@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core",
+      "dependsOn": [
+        "pkg:npm/react-remove-scroll@2.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/%40mantine/hooks@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
         "pkg:npm/clsx@2.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flukeed%2Fclsx.git",
         "pkg:npm/%40floating-ui/react@0.26.28?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react",
-        "pkg:npm/react-number-format@5.4.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
+        "pkg:npm/react-number-format@5.4.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
         "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
         "pkg:npm/react-textarea-autosize@8.5.9?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Freact-textarea-autosize.git"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40mantine/notifications@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
+      "dependsOn": [
+        "pkg:npm/%40mantine/hooks@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
+        "pkg:npm/%40mantine/store@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
+        "pkg:npm/%40mantine/core@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40reduxjs/toolkit@2.8.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-toolkit.git",
+      "dependsOn": [
+        "pkg:npm/redux@5.0.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux.git",
+        "pkg:npm/immer@10.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git",
+        "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git",
+        "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git"
       ]
     },
     {
@@ -3339,16 +3349,6 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40mantine/notifications@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/notifications",
-      "dependsOn": [
-        "pkg:npm/%40mantine/hooks@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
-        "pkg:npm/%40mantine/store@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
-        "pkg:npm/%40mantine/core@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/core"
-      ]
-    },
-    {
       "ref": "pkg:npm/%40tanstack/react-query@5.83.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/react-query",
       "dependsOn": [
         "pkg:npm/%40tanstack/query-core@5.83.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/query-core",
@@ -3356,57 +3356,19 @@
       ]
     },
     {
-      "ref": "pkg:npm/use-sync-external-store@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store",
+      "ref": "pkg:npm/lodash-es@4.17.21?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flodash%2Flodash.git"
+    },
+    {
+      "ref": "pkg:npm/use-sync-external-store@1.5.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/use-sync-external-store",
       "dependsOn": [
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
       ]
     },
     {
-      "ref": "pkg:npm/lodash-es@4.17.21?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flodash%2Flodash.git"
+      "ref": "pkg:npm/stylis@4.3.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git"
     },
     {
       "ref": "pkg:npm/react-fast-compare@2.0.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FFormidableLabs%2Freact-fast-compare.git"
-    },
-    {
-      "ref": "pkg:npm/stylis@4.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git"
-    },
-    {
-      "ref": "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git",
-      "dependsOn": [
-        "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is"
-      ]
-    },
-    {
-      "ref": "pkg:npm/immer@10.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git"
-    },
-    {
-      "ref": "pkg:npm/%40emotion/utils@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
-    },
-    {
-      "ref": "pkg:npm/%40emotion/cache@11.10.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "dependsOn": [
-        "pkg:npm/%40emotion/sheet@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/stylis@4.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
-        "pkg:npm/%40emotion/weak-memoize@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/%40emotion/memoize@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
-      ]
-    },
-    {
-      "ref": "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git"
-    },
-    {
-      "ref": "pkg:npm/%40emotion/serialize@1.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "dependsOn": [
-        "pkg:npm/%40emotion/hash@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/%40emotion/unitless@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-        "pkg:npm/%40emotion/memoize@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
-      ]
-    },
-    {
-      "ref": "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git"
-    },
-    {
-      "ref": "pkg:npm/%40emotion/weak-memoize@0.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
     },
     {
       "ref": "pkg:npm/deepmerge@2.2.1?vcs_url=git%3A%2F%2Fgithub.com%2FKyleAMathews%2Fdeepmerge.git"
@@ -3415,43 +3377,72 @@
       "ref": "pkg:npm/shallowequal@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fdashed%2Fshallowequal.git"
     },
     {
-      "ref": "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
-      ]
-    },
-    {
-      "ref": "pkg:npm/tslib@2.7.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git"
+      "ref": "pkg:npm/tslib@2.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git"
     },
     {
       "ref": "pkg:npm/%40remix-run/router@1.20.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fremix-run%2Freact-router.git#packages/router"
     },
     {
-      "ref": "pkg:npm/serialize-query-params@2.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fpbeshai%2Fuse-query-params.git"
+      "ref": "pkg:npm/hoist-non-react-statics@3.3.2?vcs_url=git%3A%2F%2Fgithub.com%2Fmridgway%2Fhoist-non-react-statics.git",
+      "dependsOn": [
+        "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is"
+      ]
     },
     {
-      "ref": "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime"
+      "ref": "pkg:npm/%40emotion/use-insertion-effect-with-fallbacks@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "dependsOn": [
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40emotion/utils@1.4.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+    },
+    {
+      "ref": "pkg:npm/%40emotion/serialize@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "dependsOn": [
+        "pkg:npm/%40emotion/hash@0.9.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40emotion/unitless@0.10.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40emotion/memoize@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40emotion/weak-memoize@0.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+    },
+    {
+      "ref": "pkg:npm/%40emotion/cache@11.14.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "dependsOn": [
+        "pkg:npm/%40emotion/sheet@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/stylis@4.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git",
+        "pkg:npm/%40emotion/weak-memoize@0.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+        "pkg:npm/%40emotion/memoize@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40emotion/unitless@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+    },
+    {
+      "ref": "pkg:npm/%40emotion/is-prop-valid@1.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
+      "dependsOn": [
+        "pkg:npm/%40emotion/memoize@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+      ]
     },
     {
       "ref": "pkg:npm/tiny-warning@1.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Falexreardon%2Ftiny-warning.git"
     },
     {
-      "ref": "pkg:npm/%40emotion/unitless@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+      "ref": "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime"
     },
     {
-      "ref": "pkg:npm/%40emotion/is-prop-valid@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main",
-      "dependsOn": [
-        "pkg:npm/%40emotion/memoize@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
-      ]
+      "ref": "pkg:npm/serialize-query-params@2.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fpbeshai%2Fuse-query-params.git"
     },
     {
-      "ref": "pkg:npm/react-remove-scroll@2.6.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
+      "ref": "pkg:npm/react-remove-scroll@2.7.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll.git",
       "dependsOn": [
-        "pkg:npm/tslib@2.7.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
+        "pkg:npm/tslib@2.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/use-sidecar@1.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Fuse-sidecar.git",
         "pkg:npm/react-remove-scroll-bar@2.3.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-remove-scroll-bar.git",
         "pkg:npm/use-callback-ref@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Fuse-callback-ref.git",
+        "pkg:npm/use-sidecar@1.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Fuse-sidecar.git",
         "pkg:npm/react-style-singleton@2.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-style-singleton.git"
       ]
     },
@@ -3459,44 +3450,18 @@
       "ref": "pkg:npm/prop-types@15.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Fprop-types.git"
     },
     {
-      "ref": "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git"
+      "ref": "pkg:npm/immer@10.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fimmerjs%2Fimmer.git"
     },
     {
-      "ref": "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
+      "ref": "pkg:npm/redux-thunk@3.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Fredux-thunk.git"
+    },
+    {
+      "ref": "pkg:npm/reselect@5.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freduxjs%2Freselect.git"
+    },
+    {
+      "ref": "pkg:npm/%40babel/runtime-corejs2@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
       "dependsOn": [
-        "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime"
-      ]
-    },
-    {
-      "ref": "pkg:npm/%40babel/runtime-corejs2@7.13.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime-corejs2",
-      "dependsOn": [
-        "pkg:npm/core-js@2.6.11?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git"
-      ]
-    },
-    {
-      "ref": "pkg:npm/prop-types-extra@1.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fprop-types-extra.git",
-      "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is",
-        "pkg:npm/warning@4.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FBerkeleyTrue%2Fwarning.git"
-      ]
-    },
-    {
-      "ref": "pkg:npm/keycode@2.2.0?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git"
-    },
-    {
-      "ref": "pkg:npm/%40tanstack/query-core@5.83.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/query-core"
-    },
-    {
-      "ref": "pkg:npm/warning@3.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FBerkeleyTrue%2Fwarning.git"
-    },
-    {
-      "ref": "pkg:npm/react-transition-group@2.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
-      "dependsOn": [
-        "pkg:npm/prop-types@15.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Fprop-types.git",
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
-        "pkg:npm/react-lifecycles-compat@3.0.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-lifecycles-compat.git"
+        "pkg:npm/core-js@2.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git"
       ]
     },
     {
@@ -3509,37 +3474,88 @@
       ]
     },
     {
-      "ref": "pkg:npm/uncontrollable@7.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
+      "ref": "pkg:npm/prop-types-extra@1.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fprop-types-extra.git",
       "dependsOn": [
-        "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/react-lifecycles-compat@3.0.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-lifecycles-compat.git",
-        "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git"
+        "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is",
+        "pkg:npm/warning@4.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FBerkeleyTrue%2Fwarning.git"
       ]
     },
     {
-      "ref": "pkg:npm/react-overlays@0.9.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
+      "ref": "pkg:npm/react-transition-group@2.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
       "dependsOn": [
-        "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
+        "pkg:npm/prop-types@15.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Fprop-types.git",
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
+        "pkg:npm/react-lifecycles-compat@3.0.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-lifecycles-compat.git"
+      ]
+    },
+    {
+      "ref": "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git"
+    },
+    {
+      "ref": "pkg:npm/%40tanstack/query-core@5.83.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FTanStack%2Fquery.git#packages/query-core"
+    },
+    {
+      "ref": "pkg:npm/warning@3.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FBerkeleyTrue%2Fwarning.git"
+    },
+    {
+      "ref": "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
+      "dependsOn": [
+        "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime"
+      ]
+    },
+    {
+      "ref": "pkg:npm/keycode@2.2.1?vcs_url=git%3A%2F%2Fgithub.com%2Ftimoxley%2Fkeycode.git"
+    },
+    {
+      "ref": "pkg:npm/react-overlays@0.9.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Freact-overlays.git",
+      "dependsOn": [
         "pkg:npm/prop-types@15.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Fprop-types.git",
         "pkg:npm/prop-types-extra@1.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fprop-types-extra.git",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/dom-helpers@3.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Fdom-helpers.git",
         "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
         "pkg:npm/warning@3.0.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FBerkeleyTrue%2Fwarning.git",
         "pkg:npm/classnames@2.5.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJedWatson%2Fclassnames.git"
       ]
     },
     {
-      "ref": "pkg:npm/scheduler@0.23.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler"
-    },
-    {
-      "ref": "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git"
+      "ref": "pkg:npm/uncontrollable@7.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fjquense%2Funcontrollable.git",
+      "dependsOn": [
+        "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/react-lifecycles-compat@3.0.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-lifecycles-compat.git",
+        "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git"
+      ]
     },
     {
       "ref": "pkg:npm/eventemitter3@1.2.0?vcs_url=git%3A%2F%2Fgithub.com%2Fprimus%2Feventemitter3.git"
     },
     {
-      "ref": "pkg:npm/%40mantine/hooks@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
+      "ref": "pkg:npm/invariant@2.2.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzertosh%2Finvariant.git"
+    },
+    {
+      "ref": "pkg:npm/scheduler@0.23.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/scheduler"
+    },
+    {
+      "ref": "pkg:npm/%40mantine/hooks@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/hooks",
+      "dependsOn": [
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
+      ]
+    },
+    {
+      "ref": "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
+      "dependsOn": [
+        "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
+        "pkg:npm/prop-types@15.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Fprop-types.git",
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
+        "pkg:npm/dom-helpers@5.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40mantine/store@7.17.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
       "dependsOn": [
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
       ]
@@ -3548,66 +3564,50 @@
       "ref": "pkg:npm/clsx@2.1.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flukeed%2Fclsx.git"
     },
     {
-      "ref": "pkg:npm/%40floating-ui/react@0.26.28?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react",
-      "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/%40floating-ui/utils@0.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
-        "pkg:npm/tabbable@6.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffocus-trap%2Ftabbable.git",
-        "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
-        "pkg:npm/%40floating-ui/react-dom@2.1.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom"
-      ]
-    },
-    {
       "ref": "pkg:npm/react-is@16.13.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-is"
     },
     {
-      "ref": "pkg:npm/stylis@4.1.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git"
-    },
-    {
-      "ref": "pkg:npm/%40emotion/hash@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
-    },
-    {
-      "ref": "pkg:npm/%40emotion/sheet@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
-    },
-    {
-      "ref": "pkg:npm/%40emotion/memoize@0.8.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
-    },
-    {
-      "ref": "pkg:npm/react-transition-group@4.4.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-transition-group.git",
+      "ref": "pkg:npm/%40floating-ui/react@0.26.28?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react",
       "dependsOn": [
-        "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
-        "pkg:npm/prop-types@15.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Fprop-types.git",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/%40floating-ui/utils@0.2.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils",
+        "pkg:npm/tabbable@6.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffocus-trap%2Ftabbable.git",
         "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom",
-        "pkg:npm/dom-helpers@5.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git"
+        "pkg:npm/%40floating-ui/react-dom@2.1.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom"
       ]
     },
     {
-      "ref": "pkg:npm/react-number-format@5.4.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
+      "ref": "pkg:npm/%40emotion/unitless@0.10.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+    },
+    {
+      "ref": "pkg:npm/%40emotion/memoize@0.9.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+    },
+    {
+      "ref": "pkg:npm/%40emotion/hash@0.9.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+    },
+    {
+      "ref": "pkg:npm/stylis@4.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthysultan%2Fstylis.js.git"
+    },
+    {
+      "ref": "pkg:npm/%40emotion/sheet@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
+    },
+    {
+      "ref": "pkg:npm/react-number-format@5.4.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fs-yadav%2Freact-number-format.git",
       "dependsOn": [
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
       ]
-    },
-    {
-      "ref": "pkg:npm/%40mantine/store@7.17.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmantinedev%2Fmantine.git#packages/%40mantine/store",
-      "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
-      ]
-    },
-    {
-      "ref": "pkg:npm/%40emotion/memoize@0.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Femotion-js%2Femotion.git#main"
     },
     {
       "ref": "pkg:npm/react-textarea-autosize@8.5.9?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Freact-textarea-autosize.git",
       "dependsOn": [
-        "pkg:npm/%40babel/runtime@7.26.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
+        "pkg:npm/%40babel/runtime@7.28.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fbabel%2Fbabel.git#packages/babel-runtime",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/use-latest@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
-        "pkg:npm/use-composed-ref@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git"
+        "pkg:npm/use-latest@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
+        "pkg:npm/use-composed-ref@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git"
       ]
     },
     {
-      "ref": "pkg:npm/core-js@2.6.11?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git"
+      "ref": "pkg:npm/core-js@2.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fzloirock%2Fcore-js.git"
     },
     {
       "ref": "pkg:npm/react-lifecycles-compat@3.0.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freactjs%2Freact-lifecycles-compat.git"
@@ -3619,41 +3619,37 @@
       ]
     },
     {
-      "ref": "pkg:npm/%40floating-ui/utils@0.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils"
+      "ref": "pkg:npm/%40floating-ui/utils@0.2.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils"
     },
     {
       "ref": "pkg:npm/tabbable@6.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffocus-trap%2Ftabbable.git"
     },
     {
-      "ref": "pkg:npm/%40floating-ui/react-dom@2.1.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom",
+      "ref": "pkg:npm/%40floating-ui/react-dom@2.1.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/react-dom",
       "dependsOn": [
-        "pkg:npm/%40floating-ui/dom@1.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
+        "pkg:npm/%40floating-ui/dom@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
         "pkg:npm/react-dom@18.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react-dom"
       ]
     },
     {
-      "ref": "pkg:npm/use-latest@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
+      "ref": "pkg:npm/use-composed-ref@1.4.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git",
       "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
-        "pkg:npm/use-isomorphic-layout-effect@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git"
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
       ]
     },
     {
-      "ref": "pkg:npm/use-composed-ref@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-composed-ref.git",
+      "ref": "pkg:npm/use-latest@1.3.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-latest.git",
       "dependsOn": [
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/use-isomorphic-layout-effect@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git"
       ]
     },
     {
       "ref": "pkg:npm/warning@4.0.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FBerkeleyTrue%2Fwarning.git"
     },
     {
-      "ref": "pkg:npm/%40floating-ui/dom@1.6.12?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
-      "dependsOn": [
-        "pkg:npm/%40floating-ui/core@1.6.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
-        "pkg:npm/%40floating-ui/utils@0.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils"
-      ]
+      "ref": "pkg:npm/dom-helpers@5.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git"
     },
     {
       "ref": "pkg:npm/use-callback-ref@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Fuse-callback-ref.git",
@@ -3664,9 +3660,16 @@
     {
       "ref": "pkg:npm/use-sidecar@1.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Fuse-sidecar.git",
       "dependsOn": [
-        "pkg:npm/tslib@2.7.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
+        "pkg:npm/tslib@2.8.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Ftslib.git",
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
         "pkg:npm/detect-node-es@1.1.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fthekashey%2Fdetect-node.git"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40floating-ui/dom@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/dom",
+      "dependsOn": [
+        "pkg:npm/%40floating-ui/core@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
+        "pkg:npm/%40floating-ui/utils@0.2.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils"
       ]
     },
     {
@@ -3677,25 +3680,22 @@
       ]
     },
     {
-      "ref": "pkg:npm/use-isomorphic-layout-effect@1.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git",
+      "ref": "pkg:npm/use-isomorphic-layout-effect@1.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FAndarist%2Fuse-isomorphic-layout-effect.git",
       "dependsOn": [
         "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
       ]
-    },
-    {
-      "ref": "pkg:npm/dom-helpers@5.2.0?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Freact-bootstrap%2Fdom-helpers.git"
     },
     {
       "ref": "pkg:npm/react-style-singleton@2.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FtheKashey%2Freact-style-singleton.git",
       "dependsOn": [
-        "pkg:npm/get-nonce@1.0.1?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2FtheKashey%2Fget-nonce.git",
-        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react"
+        "pkg:npm/react@18.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffacebook%2Freact.git#packages/react",
+        "pkg:npm/get-nonce@1.0.1?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2FtheKashey%2Fget-nonce.git"
       ]
     },
     {
-      "ref": "pkg:npm/%40floating-ui/core@1.6.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
+      "ref": "pkg:npm/%40floating-ui/core@1.7.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/core",
       "dependsOn": [
-        "pkg:npm/%40floating-ui/utils@0.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils"
+        "pkg:npm/%40floating-ui/utils@0.2.10?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Ffloating-ui%2Ffloating-ui.git#packages/utils"
       ]
     },
     {

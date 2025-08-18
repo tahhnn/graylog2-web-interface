@@ -14,10 +14,12 @@
  * along with this program. If not, see
  * <http://www.mongodb.com/licensing/server-side-public-license>.
  */
+
 import * as React from 'react';
 import { useState, useEffect, useRef, useMemo } from 'react';
 import isFunction from 'lodash/isFunction';
 import type { Optional } from 'utility-types';
+import type { JSX } from 'react';
 
 import isDeepEqual from './isDeepEqual';
 
@@ -32,7 +34,7 @@ export type ResultType<Stores> = { [K in keyof Stores]: ExtractStoreState<Stores
 
 type ReplaceUnknownWithEmptyObject<T> = T;
 
-type PropsWithDefaults<C extends React.ComponentType> = JSX.LibraryManagedAttributes<
+type PropsWithDefaults<C extends React.ComponentType<any>> = JSX.LibraryManagedAttributes<
   C,
   ReplaceUnknownWithEmptyObject<React.ComponentProps<C>>
 >;
@@ -65,10 +67,9 @@ export function useStore(store, propsMapper = id) {
   return mappedStoreState;
 }
 
-// @ts-expect-error
-type ConnectedProps<C, NewProps> = Optional<PropsWithDefaults<C>, keyof NewProps>;
+type ConnectedProps<C extends React.ComponentType<any>, NewProps> = Optional<PropsWithDefaults<C>, keyof NewProps>;
 
-type ConnectedComponent<C, NewProps> = React.ComponentType<ConnectedProps<C, NewProps>>;
+type ConnectedComponent<C extends React.ComponentType<any>, NewProps> = React.ComponentType<ConnectedProps<C, NewProps>>;
 
 /**
  * Generating a higher order component wrapping an ES6 React component class, connecting it to the supplied stores.
@@ -96,13 +97,13 @@ type ConnectedComponent<C, NewProps> = React.ComponentType<ConnectedProps<C, New
  *
  */
 
-function connect<C extends React.ComponentType<React.ComponentProps<C>>, Stores extends object>(
+function connect<C extends React.ComponentType<any>, Stores extends object>(
   Component: C,
   stores: Stores,
 ): ConnectedComponent<C, Stores>;
 
 function connect<
-  C extends React.ComponentType<React.ComponentProps<C>>,
+  C extends React.ComponentType<any>,
   Stores extends object,
   MappedProps extends object,
 >(
@@ -111,7 +112,7 @@ function connect<
   mapProps: PropsMapper<ResultType<Stores>, MappedProps>,
 ): ConnectedComponent<C, MappedProps>;
 
-function connect<C extends React.ComponentType<React.ComponentProps<C>>, Stores, MappedProps extends object>(
+function connect<C extends React.ComponentType<any>, Stores, MappedProps extends object>(
   Component: C,
   stores: Stores,
   mapProps: PropsMapper<ResultType<Stores>, MappedProps> = (props: ResultType<Stores>) => props as MappedProps,
