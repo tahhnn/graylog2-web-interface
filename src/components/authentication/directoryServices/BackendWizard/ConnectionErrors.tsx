@@ -29,13 +29,11 @@ export const Title = styled.div`
   margin-bottom: 5px;
 `;
 
-const ErrorsList = styled.ul(
-  ({ theme }) => `
+const ErrorsList = styled.ul`
   font-family: Goldman;
   list-style: initial;
   padding-left: 20px;
-`,
-);
+`;
 
 type Props = {
   errors: Array<string>;

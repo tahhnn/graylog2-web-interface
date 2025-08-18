@@ -16,17 +16,15 @@
  */
 import React from 'react';
 import Immutable from 'immutable';
-import styled, { css } from 'styled-components';
+import styled from 'styled-components';
 
 import { Alert } from 'components/bootstrap';
 import { FULL_MESSAGE_FIELD, MESSAGE_FIELD } from 'views/Constants';
 
-const MessageTerms = styled.span(
-  ({ theme }) => css`
-    margin-right: 8px;
-    font-family: Goldman;
-  `,
-);
+const MessageTerms = styled.span`
+  margin-right: 8px;
+  font-family: Goldman;
+`;
 
 type MessageFieldDescriptionProps = {
   message: any;

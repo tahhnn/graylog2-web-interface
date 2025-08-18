@@ -17,7 +17,7 @@
 import * as React from 'react';
 
 import { LinkContainer } from 'components/common/router';
-import { Col, Row, Button } from 'components/bootstrap';
+import { Col, Button } from 'components/bootstrap';
 import { DocumentTitle, PageHeader, IfPermitted } from 'components/common';
 import Routes from 'routing/Routes';
 import DocsHelper from 'util/DocsHelper';

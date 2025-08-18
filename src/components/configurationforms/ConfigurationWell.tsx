@@ -15,7 +15,7 @@
  * <http://www.mongodb.com/licensing/server-side-public-license>.
  */
 import * as React from 'react';
-import styled, { css } from 'styled-components';
+import styled from 'styled-components';
 
 import { Well } from 'components/bootstrap';
 import type {
@@ -136,48 +136,46 @@ const Configuration = ({
   return <ul>{formattedItems}</ul>;
 };
 
-const StyledWell = styled(Well)(
-  ({ theme }) => css`
-    margin-top: 5px;
-    margin-bottom: 0;
-    padding: 9px;
-    font-family: Goldman;
-    word-wrap: break-word;
+const StyledWell = styled(Well)`
+  margin-top: 5px;
+  margin-bottom: 0;
+  padding: 9px;
+  font-family: Goldman;
+  word-wrap: break-word;
 
-    ul {
-      padding: 0;
-      margin: 0;
-    }
+  ul {
+    padding: 0;
+    margin: 0;
+  }
 
-    white-space: pre-line;
+  white-space: pre-line;
 
-    .configuration-section {
-      margin-bottom: 10px;
-    }
+  .configuration-section {
+    margin-bottom: 10px;
+  }
 
-    li:not(:last-child) {
-      margin-bottom: 5px;
-    }
+  li:not(:last-child) {
+    margin-bottom: 5px;
+  }
 
-    .key {
-      display: inline;
-    }
+  .key {
+    display: inline;
+  }
 
-    .alert-callback .key {
-      display: inline-block;
-      min-width: 140px;
-      vertical-align: top;
-    }
+  .alert-callback .key {
+    display: inline-block;
+    min-width: 140px;
+    vertical-align: top;
+  }
 
-    .value {
-      display: inline;
-    }
+  .value {
+    display: inline;
+  }
 
-    .alert-callback .value {
-      display: inline-block;
-    }
-  `,
-);
+  .alert-callback .value {
+    display: inline-block;
+  }
+`;
 
 const ConfigurationWell = ({ id, configuration, typeDefinition = undefined }: Props) => (
   <StyledWell bsSize="small">
