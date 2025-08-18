@@ -35,7 +35,7 @@ const Container = styled(ButtonToolbar)`
 
 const StyledButton = styled(Button)(
   ({ theme }) => css`
-  font-family: ${theme.fonts.family.navigation};
+  font-family: Goldman;
   font-size: ${theme.fonts.size.navigation};
   color: ${theme.colors.text.primary};
   

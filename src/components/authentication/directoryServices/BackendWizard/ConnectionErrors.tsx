@@ -31,7 +31,7 @@ export const Title = styled.div`
 
 const ErrorsList = styled.ul(
   ({ theme }) => `
-  font-family: ${theme.fonts.family.monospace};
+  font-family: Goldman;
   list-style: initial;
   padding-left: 20px;
 `,

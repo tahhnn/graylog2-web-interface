@@ -141,7 +141,7 @@ const StyledWell = styled(Well)(
     margin-top: 5px;
     margin-bottom: 0;
     padding: 9px;
-    font-family: ${theme.fonts.family.monospace};
+    font-family: Goldman;
     word-wrap: break-word;
 
     ul {

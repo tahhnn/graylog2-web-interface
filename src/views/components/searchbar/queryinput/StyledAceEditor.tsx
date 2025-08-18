@@ -173,7 +173,7 @@ const StyledAceEditor = styled(AceEditor)<Props>(
         transform: none;
         opacity: 1;
         z-index: auto !important;
-        font-family: ${$scTheme.fonts.family.monospace} !important;
+        font-family: Goldman !important;
         font-size: ${$scTheme.fonts.size.body};
         color: ${$scTheme.colors.input.placeholder};
         text-overflow: ellipsis;

@@ -25,7 +25,7 @@ const StyledListItem = styled.li(
     padding: 15px 0;
 
     h2 {
-      font-family: ${theme.fonts.family.body};
+      font-family: Goldman;
     }
 
     h2 .label {

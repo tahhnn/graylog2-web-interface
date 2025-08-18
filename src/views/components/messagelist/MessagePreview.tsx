@@ -32,7 +32,7 @@ const TableRow = styled.tr(
         border-top: 0;
         padding-top: 0;
         padding-bottom: 4px;
-        font-family: ${theme.fonts.family.monospace};
+        font-family: Goldman;
         color: ${theme.colors.variant.dark.info};
       }
     }

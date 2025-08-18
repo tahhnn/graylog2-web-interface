@@ -29,7 +29,7 @@ const InputIO = styled.span(
     }
 
     .value {
-      font-family: ${theme.fonts.family.monospace};
+      font-family: Goldman;
     }
 
     .persec {

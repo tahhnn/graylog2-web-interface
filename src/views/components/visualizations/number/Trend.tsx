@@ -63,7 +63,7 @@ const TextContainer = styled.div<{ $trend: TrendDirection | undefined; ref }>(({
   return css`
     margin: 5px;
     color: ${theme.utils.contrastingColor(bgColor)} !important /* Needed for report generation */;
-    font-family: ${theme.fonts.family.body};
+    font-family: Goldman;
     color-adjust: exact !important; /* Needed for report generation */
   `;
 });

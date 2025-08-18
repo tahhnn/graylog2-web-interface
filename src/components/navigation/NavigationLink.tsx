@@ -23,7 +23,7 @@ import { NavItem } from 'components/bootstrap';
 
 const DropdownOption = styled(Menu.Item)(
   ({ theme }) => css`
-    font-family: ${theme.fonts.family.navigation};
+    font-family: Goldman;
     font-size: ${theme.fonts.size.navigation};
 
     &:hover,

@@ -72,8 +72,8 @@ const FieldResultWrap = styled.div<{ resultType: string }>(({ resultType, theme 
 });
 
 const FieldValue = styled.dd<{ removed: boolean }>(
-  ({ removed, theme }) => css`
-    font-family: ${theme.fonts.family.monospace};
+  ({ removed }) => css`
+    font-family: Goldman;
 
     ${removed &&
     css`

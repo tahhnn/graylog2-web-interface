@@ -31,7 +31,7 @@ const GlobalThemeStyles = createGlobalStyle(
     body {
       background-color: ${theme.colors.global.background};
       color: ${theme.colors.text.primary};
-      font-family: ${theme.fonts.family.body};
+      font-family: Goldman;
       height: 100vh;
     }
 

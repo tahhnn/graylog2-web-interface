@@ -37,7 +37,7 @@ const StyledNavbar = styled(Navbar)(
       .navbar-nav > li,
       .navbar-nav > span {
         > * {
-          font-family: ${theme.fonts.family.navigation};
+          font-family: Goldman;
           font-size: ${theme.fonts.size.navigation};
 
           &:hover,
@@ -60,7 +60,7 @@ const StyledNavbar = styled(Navbar)(
 
     .dropdown-menu li {
       &:not(.dropdown-header) {
-        font-family: ${theme.fonts.family.navigation};
+        font-family: Goldman;
         font-size: ${theme.fonts.size.navigation};
       }
 
@@ -94,7 +94,7 @@ const StyledNavbar = styled(Navbar)(
         .dropdown-toggle,
         #welcome-nav-link {
           font-size: ${theme.fonts.size.body};
-          font-family: ${theme.fonts.family.body};
+          font-family: Goldman;
           padding: 0 15px;
           height: ${NAV_ITEM_HEIGHT};
           display: inline-flex;

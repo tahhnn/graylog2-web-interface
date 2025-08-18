@@ -45,8 +45,8 @@ const DecoratedField = styled.small(
 );
 
 const DefinitionDescription = styled.dd(
-  ({ theme }) => `
-  font-family: ${theme.fonts.family.monospace};
+  () => `
+  font-family: Goldman;
 `,
 );
 

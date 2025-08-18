@@ -51,7 +51,7 @@ const TimeRangeString = styled.div(
   background-color: ${theme.colors.variant.lightest.primary};
   color: ${theme.colors.variant.darker.primary};
   font-size: ${theme.fonts.size.body};
-  font-family: ${theme.fonts.family.monospace};
+  font-family: Goldman;
 `,
 );
 

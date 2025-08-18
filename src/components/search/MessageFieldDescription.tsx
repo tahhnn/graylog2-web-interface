@@ -24,7 +24,7 @@ import { FULL_MESSAGE_FIELD, MESSAGE_FIELD } from 'views/Constants';
 const MessageTerms = styled.span(
   ({ theme }) => css`
     margin-right: 8px;
-    font-family: ${theme.fonts.family.monospace};
+    font-family: Goldman;
   `,
 );
 

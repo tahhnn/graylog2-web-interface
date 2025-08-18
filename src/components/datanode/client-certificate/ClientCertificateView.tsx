@@ -33,7 +33,7 @@ const Textarea = styled.textarea(
     flex: 1;
     margin: 15px 0 7px;
     border: 1px solid ${theme.colors.variant.lighter.default};
-    font-family: ${theme.fonts.family.monospace};
+    font-family:  Goldman;
     font-size: ${theme.fonts.size.body};
 
     &:focus {

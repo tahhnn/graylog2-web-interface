@@ -67,7 +67,7 @@ const MarkdownStyles = styled.div<{ $noPadding?: boolean }>`
     & > h5,
     & > h6 {
       margin-bottom: 8px;
-      font-family: ${({ theme }) => theme.fonts.family.body};
+      font-family: Goldman;
     }
 
     & > hr {

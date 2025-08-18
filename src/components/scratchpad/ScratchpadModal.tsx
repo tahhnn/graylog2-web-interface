@@ -57,7 +57,7 @@ const Textarea = styled.textarea<{ $copied: boolean }>(
     transition:
       border 150ms ease-in-out,
       box-shadow 150ms ease-in-out;
-    font-family: ${theme.fonts.family.monospace};
+    font-family: Goldman;
     font-size: ${theme.fonts.size.body};
 
     &:focus {

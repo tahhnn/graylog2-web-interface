@@ -25,7 +25,7 @@ import type { TeamsNotificationSummaryV2Type } from '../types';
 const NewExampleWell = styled(Well)(
   ({ theme }) => css`
     margin-bottom: 5px;
-    font-family: ${theme.fonts.family.monospace};
+    font-family: Goldman;
     font-size: ${theme.fonts.size.body};
     white-space: pre-wrap;
     word-wrap: break-word;

@@ -60,7 +60,7 @@ const MessageDetailsDefinitionList = styled.dl(
     }
 
     &.message-details-fields .field-value {
-      font-family: ${theme.fonts.family.monospace};
+      font-family: Goldman;
     }
 
     &.message-details-fields dd.message-field .field-value {

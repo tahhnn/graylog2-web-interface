@@ -33,7 +33,7 @@ const MetricListWrap = styled.ul(
 
       .name {
         font-size: ${theme.fonts.size.body};
-        font-family: ${theme.fonts.family.monospace};
+        font-family: Goldman;
         word-break: break-all;
 
         .open:hover {

@@ -143,7 +143,7 @@ const singleValueAndPlaceholder =
   (base) => ({
     ...base,
     lineHeight: '28px',
-    fontFamily: theme.fonts.family.body,
+    fontFamily: "Goldman",
     fontSize: theme.fonts.size.body,
     fontWeight: 400,
   });
@@ -154,7 +154,7 @@ const placeholderStyling =
     ...base,
     color: theme.colors.input.placeholder,
     lineHeight: '28px',
-    fontFamily: theme.fonts.family.body,
+    fontFamily: "Goldman",
     fontSize: theme.fonts.size.body,
     fontWeight: 400,
     whiteSpace: 'nowrap',

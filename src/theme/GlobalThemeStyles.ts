@@ -17,9 +17,15 @@
 import { createGlobalStyle, css } from 'styled-components';
 
 import { RowContentStyles } from 'components/bootstrap/Row';
-
+const GoldmanRegular = require("../assets/font/Goldman-Regular.ttf");
 const GlobalThemeStyles = createGlobalStyle(
   ({ theme }) => css`
+    @font-face {
+      font-family: 'Goldman';
+      src: url(${GoldmanRegular}) format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
     #editor {
       height: 256px;
     }
@@ -31,7 +37,7 @@ const GlobalThemeStyles = createGlobalStyle(
     body {
       background-color: ${theme.colors.global.background};
       color: ${theme.colors.text.primary};
-      font-family: ${theme.fonts.family.body};
+      font-family: Goldman;
       font-size: ${theme.fonts.size.body};
       line-height: 1.25;
       height: 100vh;
@@ -56,7 +62,7 @@ const GlobalThemeStyles = createGlobalStyle(
 
     h1,
     h2 {
-      font-family: ${theme.fonts.family.navigation};
+      font-family: Goldman;
     }
 
     h1,
@@ -124,7 +130,7 @@ const GlobalThemeStyles = createGlobalStyle(
       background-color: ${theme.colors.input.background};
       border-color: ${theme.colors.input.border};
       border-radius: 0;
-      font-family: ${theme.fonts.family.body};
+      font-family: Goldman;
 
       &::placeholder {
         color: ${theme.colors.input.placeholder};
@@ -452,7 +458,7 @@ const GlobalThemeStyles = createGlobalStyle(
     }
 
     .btn-text {
-      font-family: ${theme.fonts.family.body};
+      font-family: Goldman;
       font-size: ${theme.fonts.size.small};
       padding: 0;
       vertical-align: baseline;

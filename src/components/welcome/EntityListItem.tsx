@@ -29,8 +29,20 @@ import useShowRouteFromGRN from 'routing/hooks/useShowRouteFromGRN';
 
 const StyledListGroupItem = styled(ListGroupItem)`
   display: flex;
-  gap: 16px;
+  gap: 9px;
   align-items: flex-start;
+  flex-direction: column;
+  
+  .list-group-item-heading{
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    display: flex;
+    gap: 1rem;
+  }
+  .list-group-item-timestamp{
+    font-size: 14px;
+  }
 `;
 
 export const StyledLabel = styled(Label)`
@@ -60,11 +72,13 @@ const EntityItem = ({ title, grn, timestamp = undefined }: Props) => {
   const showLink = !!entityLink && hasReadPermission;
 
   return (
-    <StyledListGroupItem>
-      <StyledLabel bsStyle="info">{entityTypeTitle}</StyledLabel>
-      {!showLink ? <i>{entityTitle}</i> : <Link to={entityLink}>{entityTitle}</Link>}
+    <StyledListGroupItem className="list-group-item">
+      <div className="list-group-item-heading">
+        <StyledLabel bsStyle="info">{entityTypeTitle}</StyledLabel>
+        {!showLink ? <i>{entityTitle}</i> : <Link to={entityLink}>{entityTitle}</Link>}
+      </div>
       {timestamp ? (
-        <LastOpenedTime>
+        <LastOpenedTime className="list-group-item-timestamp">
           <RelativeTime dateTime={timestamp} />
         </LastOpenedTime>
       ) : null}

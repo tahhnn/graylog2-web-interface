@@ -37,7 +37,7 @@ const NodeRow = styled.div(
     .well {
       margin-bottom: 0;
       margin-top: 3px;
-      font-family: ${theme.fonts.family.monospace};
+      font-family: Goldman;
       font-size: ${theme.fonts.size.small};
     }
 

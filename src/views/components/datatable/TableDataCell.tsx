@@ -17,8 +17,8 @@
 import styled, { css } from 'styled-components';
 
 const TableDataCell = styled.td<{ $isNumeric: boolean }>(
-  ({ $isNumeric, theme }) => css`
-    ${$isNumeric ? `font-family: ${theme.fonts.family.monospace};` : ''}
+  ({ $isNumeric }) => css`
+    ${$isNumeric ? `font-family: Goldman;` : ''}
     ${$isNumeric ? 'text-align: right' : ''}
   `,
 );

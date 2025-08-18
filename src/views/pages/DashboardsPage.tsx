@@ -24,6 +24,7 @@ import DocsHelper from 'util/DocsHelper';
 import DashboardsOverview from 'views/components/dashboard/DashboardsOverview';
 import useSendTelemetry from 'logic/telemetry/useSendTelemetry';
 import { TELEMETRY_EVENT_TYPE } from 'logic/telemetry/Constants';
+import ContentCardRow from '../../components/common/ContentCardRow';
 
 const DashboardsPage = () => {
   const sendTelemetry = useSendTelemetry();
@@ -59,11 +60,11 @@ const DashboardsPage = () => {
         </span>
       </PageHeader>
 
-      <Row className="content">
+      <ContentCardRow>
         <Col md={12}>
           <DashboardsOverview />
         </Col>
-      </Row>
+      </ContentCardRow>
     </DocumentTitle>
   );
 };
