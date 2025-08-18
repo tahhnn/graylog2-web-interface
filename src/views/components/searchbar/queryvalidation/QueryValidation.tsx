@@ -235,11 +235,12 @@ const QueryValidation = ({ validationExplanations = [] }: Props) => {
               <ErrorIcon $status={status} name={isInfo ? 'database' : 'error'} />
             </ExplanationTrigger>
           ) : (
-            <DocumentationLink
-              page={DocsHelper.PAGES.SEARCH_QUERY_LANGUAGE}
-              title="Search query syntax documentation"
-              text={<Icon name="lightbulb_circle" />}
-            />
+            // <DocumentationLink
+            //   page={DocsHelper.PAGES.SEARCH_QUERY_LANGUAGE}
+            //   title="Search query syntax documentation"
+            //   text={<Icon name="lightbulb_circle" />}
+            // />
+            <h1 style={{ display: 'none' }}>alo</h1>
           )}
         </Container>
       </Popover.Target>

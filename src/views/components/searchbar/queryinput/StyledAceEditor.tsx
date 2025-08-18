@@ -164,12 +164,6 @@ const StyledAceEditor = styled(AceEditor)<Props>(
       }
 
       .ace_placeholder {
-        left: 0;
-        right: 0;
-        padding: 0;
-        margin-top: 6px;
-        margin-left: 4px;
-        margin-right: 4px;
         transform: none;
         opacity: 1;
         z-index: auto !important;
@@ -179,7 +173,26 @@ const StyledAceEditor = styled(AceEditor)<Props>(
         text-overflow: ellipsis;
         max-width: 100%;
         overflow: hidden;
+        font-size: 14px;
       }
+
+      .ace_scroller {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        position: absolute;
+        overflow: hidden;
+        top: 0;
+        bottom: 0;
+        background-color: inherit;
+        -ms-user-select: none;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        user-select: none;
+        cursor: text;
+        display: flex;
+        align-items: center;
+    }
 
       .ace_marker {
         border-bottom: 2px dashed;

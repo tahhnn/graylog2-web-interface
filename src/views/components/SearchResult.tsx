@@ -25,6 +25,7 @@ import LoadingIndicator from 'components/common/LoadingIndicator';
 import { Row, Col } from 'components/bootstrap';
 import WidgetFocusContext from 'views/components/contexts/WidgetFocusContext';
 import useIsLoading from 'views/hooks/useIsLoading';
+import ContentCardRow from 'components/common/ContentCardRow';
 
 const StyledRow = styled(Row)<{ $hasFocusedWidget: boolean }>(
   ({ $hasFocusedWidget }) => css`
@@ -56,7 +57,9 @@ const SearchResult = React.memo(() => {
   return (
     <StyledRow $hasFocusedWidget={hasFocusedWidget}>
       <StyledCol>
-        <Query />
+        <ContentCardRow>
+          <Query />
+        </ContentCardRow>
         <SearchLoadingIndicator />
       </StyledCol>
     </StyledRow>
